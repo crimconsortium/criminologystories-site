@@ -50,7 +50,7 @@
     "training at Indiana University under Edwin Sutherland"
    ],
    "portrait": "assets/portraits/albertcohen.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "f5aeb0a789d06c6a694108dfe6ad1a5d47fa7179b6b34b0f38e753e0c6c43ab1",
    "transcript_markdown": "transcripts/albertcohen.md",
    "arweave_tx": null,
@@ -121,7 +121,7 @@
     "mentorship"
    ],
    "portrait": "assets/portraits/alexrpiquero.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "0b186529e55b08c5bfb49ca172715b7fe6b9aa89a67c035d8b66e4f069507838",
    "transcript_markdown": "transcripts/alexrpiquero.md",
    "arweave_tx": null,
@@ -190,7 +190,7 @@
     "European Society of Criminology"
    ],
    "portrait": "assets/portraits/alidavmerlo.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "ec0c50df1dfc9753df676cca5db6970adf12fed89f6eac75a3b380b07fcf187f",
    "transcript_markdown": "transcripts/alidavmerlo.md",
    "arweave_tx": null,
@@ -323,7 +323,7 @@
     "sociology of knowledge"
    ],
    "portrait": "assets/portraits/brendandooley.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "4be05f84d45f96e1037cf2dfea2cb38e31aec5cec6559ccaf1c8988f1accbee3",
    "transcript_markdown": "transcripts/brendandooley.md",
    "arweave_tx": null,
@@ -746,7 +746,7 @@
     "evaluation research"
    ],
    "portrait": "assets/portraits/danmears.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "88595512598a60960b322a4af8e8a5263133dc656392582b4a71b98911423e5c",
    "transcript_markdown": "transcripts/danmears.md",
    "arweave_tx": null,
@@ -924,7 +924,7 @@
     "place-based criminology"
    ],
    "portrait": "assets/portraits/davidweisburd.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "d04378d3e1a073d44e487635b5bf58c7c4ab80daebc77948470ea6e2cfcf75b5",
    "transcript_markdown": "transcripts/davidweisburd.md",
    "arweave_tx": null,
@@ -1218,7 +1218,7 @@
     "American Society of Criminology"
    ],
    "portrait": "assets/portraits/edwardlatessa.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "acfbc86869565a7e26e7b608f325d4c3bec0ddc36d4742a259624ea3b30a6889",
    "transcript_markdown": "transcripts/edwardlatessa.md",
    "arweave_tx": null,
@@ -1311,7 +1311,7 @@
     "organized crime"
    ],
    "portrait": "assets/portraits/ernestosavona.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "475c44ac21da468d0af22fe73b51acb3697b27f4539d3c8ee64300dddedc6c09",
    "transcript_markdown": "transcripts/ernestosavona.md",
    "arweave_tx": null,
@@ -1479,7 +1479,7 @@
     "criminal justice policy"
    ],
    "portrait": "assets/portraits/franklinzimring.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "511e4b937d3386ed829a42caa339910132a238653a10d29985bb80a992393139",
    "transcript_markdown": "transcripts/franklinzimring.md",
    "arweave_tx": null,
@@ -1615,7 +1615,7 @@
     "and Vanderbilt"
    ],
    "portrait": "assets/portraits/garyjensen.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "a21328c8c9ad3e64de65c0e0c3a44db8abd9c5f3fe5a28188a807229cfce0bbb",
    "transcript_markdown": "transcripts/garyjensen.md",
    "arweave_tx": null,
@@ -1686,7 +1686,7 @@
     "police leadership"
    ],
    "portrait": "assets/portraits/gennarofvito.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "d9f97271fef4d40a343f6c1b470bc0a51c985240cbb4bf240a2285244ead05e7",
    "transcript_markdown": "transcripts/gennarofvito.md",
    "arweave_tx": null,
@@ -1861,7 +1861,7 @@
     "homelessness"
    ],
    "portrait": "assets/portraits/greggbarak.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "a2c46cf62d86613a767a43171ac427597bb56c397ec0489450cee4e51c9a1dcb",
    "transcript_markdown": "transcripts/greggbarak.md",
    "arweave_tx": null,
@@ -1893,7 +1893,7 @@
     "the state of prisons"
    ],
    "portrait": "assets/portraits/greshamsykes.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "c7f74cbccb7313884de5914128d1ecf910a1202b438643d86afdc6a8cda07d9d",
    "transcript_markdown": "transcripts/greshamsykes.md",
    "arweave_tx": null,
@@ -1987,7 +1987,7 @@
     "John Jay College of Criminal Justice"
    ],
    "portrait": "assets/portraits/henrypontell.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "2b65e488c499ffe654a733d6258ee1c1e13629c85e0929d5cb3bc436a64779a5",
    "transcript_markdown": "transcripts/henrypontell.md",
    "arweave_tx": null,
@@ -2056,7 +2056,7 @@
     "social control"
    ],
    "portrait": "assets/portraits/jackpgibbs.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "1039b52a2e4ec57729eda5d57d4bd77d2747aa01a03aa0443e026c34305ce853",
    "transcript_markdown": "transcripts/jackpgibbs.md",
    "arweave_tx": null,
@@ -2318,7 +2318,7 @@
     "program fidelity"
    ],
    "portrait": "assets/portraits/jmitchellmiller.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "4753c004a6231bfab438a82283a243789d5eb21606683a550e94e6196e68e65b",
    "transcript_markdown": "transcripts/jmitchellmiller.md",
    "arweave_tx": null,
@@ -2631,7 +2631,7 @@
     "American Society of Criminology"
    ],
    "portrait": "assets/portraits/jonathansimon.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "03509a5a69a4649a6a7c158dbaf552dc278c07edf0caf6c24dad3c01e361b981",
    "transcript_markdown": "transcripts/jonathansimon.md",
    "arweave_tx": null,
@@ -2664,7 +2664,7 @@
     "African Americans and criminal justice"
    ],
    "portrait": "assets/portraits/juliusdebro.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "0b6953b395dd1bc997f285f5f64fc9eb7b39f26de99e64809ba38d16e710f862",
    "transcript_markdown": "transcripts/juliusdebro.md",
    "arweave_tx": null,
@@ -2805,7 +2805,7 @@
     "policy"
    ],
    "portrait": "assets/portraits/leonradzinowicz.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "e7a8299d95a5ac456033cce00cedd63680c28a13ced6308a5d4a18297be3cf16",
    "transcript_markdown": "transcripts/leonradzinowicz.md",
    "arweave_tx": null,
@@ -3168,7 +3168,7 @@
     "mentoring"
    ],
    "portrait": "assets/portraits/martinkillias.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "e57195fa4286480b775ee6bf860084493054201709cb6750b6313958adb73b55",
    "transcript_markdown": "transcripts/martinkillias.md",
    "arweave_tx": null,
@@ -3266,7 +3266,7 @@
     "LGBTQIA+ correctional clientele"
    ],
    "portrait": "assets/portraits/marystohr.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "76f13abf85b15c50163e0cb3a46f6614e8a94573a025b35bed9c8e4e7eb6b51a",
    "transcript_markdown": "transcripts/marystohr.md",
    "arweave_tx": null,
@@ -3472,7 +3472,7 @@
     "University of Cincinnati"
    ],
    "portrait": "assets/portraits/michaellbenson.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "911332b440c74345df9a7b7eaa45f751cff8af26419ae9763dad1d1184020f17",
    "transcript_markdown": "transcripts/michaellbenson.md",
    "arweave_tx": null,
@@ -3535,7 +3535,7 @@
     "class and crime"
    ],
    "portrait": "assets/portraits/nealshover.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "2de9aa3e750d0b5124aa0ff7f8abe14ccf6c725d1ed5c51ce226c37fdb556ff0",
    "transcript_markdown": "transcripts/nealshover.md",
    "arweave_tx": null,
@@ -3661,7 +3661,7 @@
     "domestic violence"
    ],
    "portrait": "assets/portraits/peggygiordano.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "ca091cf0b7eb53f4ebfe438724b8c9ba8596b2ad5880489e1f39c076ca0e4082",
    "transcript_markdown": "transcripts/peggygiordano.md",
    "arweave_tx": null,
@@ -3695,7 +3695,7 @@
     "Northeastern Association of Criminal Justice Sciences"
    ],
    "portrait": "assets/portraits/peterbenekos.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "dd79f03126595a76ad6f4fe8f9983126010c68147c4cdff0e0f6f223c579667d",
    "transcript_markdown": "transcripts/peterbenekos.md",
    "arweave_tx": null,
@@ -3934,7 +3934,7 @@
     "radical criminology and mainstream"
    ],
    "portrait": "assets/portraits/richardquinney.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "33cf84d49686097c5db9f520b4a79dac2c9a7b2ae05fda0b29cc145960daeaee",
    "transcript_markdown": "transcripts/richardquinney.md",
    "arweave_tx": null,
@@ -4256,7 +4256,7 @@
     "environmental crime"
    ],
    "portrait": "assets/portraits/ronaldvclarke.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "18215cdb940fcb6a5fcf9b7998888b58adfb14beeb5f3101afcad2f62ee92d4c",
    "transcript_markdown": "transcripts/ronaldvclarke.md",
    "arweave_tx": null,
@@ -4370,7 +4370,7 @@
     "Vollmer Award"
    ],
    "portrait": "assets/portraits/scottdecker.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "ddafc8b9ffd8c84a1f026024dc7ecef804ae37d074b1afef9a6e10b4f2750001",
    "transcript_markdown": "transcripts/scottdecker.md",
    "arweave_tx": null,
@@ -4433,7 +4433,7 @@
     "and policy; Carnegie-Mellon University; desistance; work and crime; recidivism; RAND Corporation"
    ],
    "portrait": "assets/portraits/shawnbushway.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "826391bbb01a00a2cda5de11418cb548f7143f8e1e1224e840fe699079155951",
    "transcript_markdown": "transcripts/shawnbushway.md",
    "arweave_tx": null,
@@ -4502,7 +4502,7 @@
     "multidisciplinary criminology"
    ],
    "portrait": "assets/portraits/sonjasnacken.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "b4afd0ba2279a27476948d6bc0af4331966618feb75a18923c599bb9e92905bb",
    "transcript_markdown": "transcripts/sonjasnacken.md",
    "arweave_tx": null,
@@ -4607,7 +4607,7 @@
     "longitudinal research"
    ],
    "portrait": "assets/portraits/terriemoffitt.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "2b8b3ccfc5aa4c9d46fc13de75e4e98a23a063e7fa18b9360c6676aa759b32eb",
    "transcript_markdown": "transcripts/terriemoffitt.md",
    "arweave_tx": null,
@@ -4709,7 +4709,7 @@
     "prison crowding"
    ],
    "portrait": "assets/portraits/tonytravisano.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "32ccd05da2d3ce13cdc619eec04ed36c55e6874cdecdd678b4be7f78ec74b4f8",
    "transcript_markdown": "transcripts/tonytravisano.md",
    "arweave_tx": null,
