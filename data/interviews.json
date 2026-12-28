@@ -1146,7 +1146,7 @@
     "studying at Harvard University"
    ],
    "portrait": "assets/portraits/dorothybracey.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "59efff6dd5306c8455fd9064af49813dc1f94ace6fdcf5ddc40ef010c8288493",
    "transcript_markdown": "transcripts/dorothybracey.md",
    "arweave_tx": null,
@@ -2987,7 +2987,7 @@
     "policy"
    ],
    "portrait": "assets/portraits/margaretazahn.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "0e7d23141f5982a792f18a3333e1bf93bb4e530ea29d852510fdbe4704d30801",
    "transcript_markdown": "transcripts/margaretazahn.md",
    "arweave_tx": null,
@@ -3801,7 +3801,7 @@
     "social ecology and crime"
    ],
    "portrait": "assets/portraits/ralphtaylor.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "f95b8651526a4478d153e6cbb86e91e655cea5059567d85f4b39d874425ce0bc",
    "transcript_markdown": "transcripts/ralphtaylor.md",
    "arweave_tx": null,
@@ -3834,7 +3834,7 @@
     "Immigration and Crime"
    ],
    "portrait": "assets/portraits/ramiromartinezjr.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "09a295aa21abc7d56652009930a7058f472a906567ee2ad6d9fa7601b4b10e92",
    "transcript_markdown": "transcripts/ramiromartinezjr.md",
    "arweave_tx": null,
@@ -4806,7 +4806,7 @@
     "international education"
    ],
    "portrait": "assets/portraits/vincentwebb.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "39c802444e79f026379cd42ba492bd3a710010595994e0f4cd83585638528e7c",
    "transcript_markdown": "transcripts/vincentwebb.md",
    "arweave_tx": null,
