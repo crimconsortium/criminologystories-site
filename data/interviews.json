@@ -1,0 +1,4860 @@
+{
+ "source_repository": "https://github.com/crimconsortium/criminologystories",
+ "source_commit": "cec81acc3fb96ae911b734b8cf172ef7244e8398",
+ "license": "CC BY-NC-SA 4.0",
+ "pages": [
+  {
+   "slug": "adrianraine",
+   "name": "Adrian Raine",
+   "type": "interview",
+   "url": "adrianraine/",
+   "official_url": "https://www.criminologystories.com/adrianraine",
+   "keywords": [
+    "United Kingdom",
+    "University of Southern California",
+    "Sanford Mednick",
+    "biological basis of anti-social behavior",
+    "schizophrenia",
+    "brain imaging",
+    "social versus biological causes of criminal behavior"
+   ],
+   "portrait": "assets/portraits/adrianraine.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "b0af868ae046cfe76fffeb01b096cfb02eea878f9b3c0946759de428f110d46d",
+   "transcript_markdown": "transcripts/adrianraine.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "adrianraine#1",
+     "video_url": "https://www.youtube.com/watch?v=SmcVIBA_d7w",
+     "caption": "With Brendan Dooley (2016)",
+     "interviewers": "Brendan Dooley",
+     "year": 2016,
+     "length": "1:32:15",
+     "transcript_words": 13003
+    }
+   ]
+  },
+  {
+   "slug": "albertcohen",
+   "name": "Albert Cohen",
+   "type": "interview",
+   "url": "albertcohen/",
+   "official_url": "https://www.criminologystories.com/albertcohen",
+   "keywords": [
+    "strain theory",
+    "youth gang formation",
+    "theory of delinquent gangs",
+    "training at Harvard under Robert Merton",
+    "training at Indiana University under Edwin Sutherland"
+   ],
+   "portrait": "assets/portraits/albertcohen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "f5aeb0a789d06c6a694108dfe6ad1a5d47fa7179b6b34b0f38e753e0c6c43ab1",
+   "transcript_markdown": "transcripts/albertcohen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "albertcohen#1",
+     "video_url": "https://www.youtube.com/watch?v=KQ_8D5pfy30",
+     "caption": "With John Laub (1997)",
+     "interviewers": "John Laub",
+     "year": 1997,
+     "length": "0:25:05",
+     "transcript_words": 2793
+    }
+   ]
+  },
+  {
+   "slug": "albertreiss",
+   "name": "Albert Reiss",
+   "type": "interview",
+   "url": "albertreiss/",
+   "official_url": "https://www.criminologystories.com/albertreiss",
+   "keywords": [
+    "Studying at Chicago",
+    "personal and social controls",
+    "victimization studies (serial victimization)",
+    "police/public interaction",
+    "police corruption",
+    "“The Social Integration of Queers and Peers” (labeling theory)",
+    "observational research",
+    "co-offending"
+   ],
+   "portrait": "assets/portraits/albertreiss.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "ae50c3c610e08244484a90457097d9c547bfe564ebf5d367561bc892d66340cd",
+   "transcript_markdown": "transcripts/albertreiss.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "albertreiss#1",
+     "video_url": "https://www.youtube.com/watch?v=wVaUZJSCabA",
+     "caption": "With Lawrence Sherman (1995)",
+     "interviewers": "Lawrence Sherman",
+     "year": 1995,
+     "length": "1:11:53",
+     "transcript_words": 10302
+    }
+   ]
+  },
+  {
+   "slug": "alexrpiquero",
+   "name": "Alex R. Piquero",
+   "type": "interview",
+   "url": "alexrpiquero/",
+   "official_url": "https://www.criminologystories.com/alexrpiquero",
+   "keywords": [
+    "University of Maryland",
+    "sports and crime",
+    "Nicky Leeper Piquero",
+    "research methodology",
+    "life course criminology",
+    "co-authorship",
+    "National Academy of Sciences",
+    "academic administration",
+    "community service",
+    "input to policy and practice",
+    "mentorship"
+   ],
+   "portrait": "assets/portraits/alexrpiquero.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0b186529e55b08c5bfb49ca172715b7fe6b9aa89a67c035d8b66e4f069507838",
+   "transcript_markdown": "transcripts/alexrpiquero.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "alexrpiquero#1",
+     "video_url": "https://www.youtube.com/watch?v=MjU2DCWt7us",
+     "caption": "With Jay Albanese & Wesley Jennings (2022)",
+     "interviewers": "Jay Albanese; Wesley Jennings",
+     "year": 2022,
+     "length": "0:45:08",
+     "transcript_words": 7598
+    }
+   ]
+  },
+  {
+   "slug": "alfredblumstein",
+   "name": "Alfred Blumstein",
+   "type": "interview",
+   "url": "alfredblumstein/",
+   "official_url": "https://www.criminologystories.com/alfredblumstein",
+   "keywords": [
+    "President's Crime Commission (1967)",
+    "operations research in criminal justice",
+    "career criminal research",
+    "racial disparities in prison",
+    "research collaborators"
+   ],
+   "portrait": "assets/portraits/alfredblumstein.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "492d2e038bc3441e77288673dc16f0113a9dc2c0aeb0b19a5b9b745a922e6160",
+   "transcript_markdown": "transcripts/alfredblumstein.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "alfredblumstein#1",
+     "video_url": "https://www.youtube.com/watch?v=NzpSdPBthwc",
+     "caption": "With Robert Sampson (2003)",
+     "interviewers": "Robert Sampson",
+     "year": 2003,
+     "length": "0:44:16",
+     "transcript_words": 5929
+    }
+   ]
+  },
+  {
+   "slug": "alidavmerlo",
+   "name": "Alida V. Merlo",
+   "type": "interview",
+   "url": "alidavmerlo/",
+   "official_url": "https://www.criminologystories.com/alidavmerlo",
+   "keywords": [
+    "Youngstown State University",
+    "Northeastern University",
+    "Fordham University",
+    "Westfield State University",
+    "juvenile justice",
+    "Indiana University of Pennsylvania",
+    "evidence-based practice",
+    "juvenile crime",
+    "disproportionate minority confinement",
+    "Academy of Criminal Justice Sciences",
+    "Prison Rape Elimination Act",
+    "European Society of Criminology"
+   ],
+   "portrait": "assets/portraits/alidavmerlo.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "ec0c50df1dfc9753df676cca5db6970adf12fed89f6eac75a3b380b07fcf187f",
+   "transcript_markdown": "transcripts/alidavmerlo.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "alidavmerlo#1",
+     "video_url": "https://www.youtube.com/watch?v=FF7zkOjssvk",
+     "caption": "With Peter Benekos (2017)",
+     "interviewers": "Peter Benekos",
+     "year": 2017,
+     "length": "1:01:28",
+     "transcript_words": 10465
+    }
+   ]
+  },
+  {
+   "slug": "alisonliebling",
+   "name": "Alison Liebling",
+   "type": "interview",
+   "url": "alisonliebling/",
+   "official_url": "https://www.criminologystories.com/alisonliebling",
+   "keywords": [
+    "Cambridge University",
+    "Prisons Research Centre",
+    "prison officers",
+    "effects of imprisonment",
+    "prison life and values",
+    "moral performance",
+    "managerialism",
+    "suicide in prison",
+    "new penology"
+   ],
+   "portrait": "assets/portraits/alisonliebling.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "6218f53fc8b30702e1e50b0f3a15482ea08a07812229d7ed4653462b4853a21f",
+   "transcript_markdown": "transcripts/alisonliebling.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "alisonliebling#1",
+     "video_url": "https://www.youtube.com/watch?v=MGlU9WM_sJo",
+     "caption": "With Diego Zysman Quiros (2018)",
+     "interviewers": "Diego Zysman Quiros",
+     "year": 2018,
+     "length": "0:15:30",
+     "transcript_words": 2057
+    }
+   ]
+  },
+  {
+   "slug": "anthonyplatt",
+   "name": "Anthony Platt",
+   "type": "interview",
+   "url": "anthonyplatt/",
+   "official_url": "https://www.criminologystories.com/anthonyplatt",
+   "keywords": [
+    "Oxford",
+    "Berkeley",
+    "Chicago",
+    "Child Savers",
+    "revisionist history",
+    "labelling theory",
+    "historical research",
+    "radical criminology"
+   ],
+   "portrait": "assets/portraits/anthonyplatt.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "2ed9dd4c1b44ee6a9fce0a95bde276e186b43bad44c7167008be1f6f8976c39b",
+   "transcript_markdown": "transcripts/anthonyplatt.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "anthonyplatt#1",
+     "video_url": "https://www.youtube.com/watch?v=45HLsr4sOU8",
+     "caption": "With Johann Koehler (2015)",
+     "interviewers": "Johann Koehler",
+     "year": 2015,
+     "length": "1:40:14",
+     "transcript_words": 15510
+    }
+   ]
+  },
+  {
+   "slug": "austinturk",
+   "name": "Austin Turk",
+   "type": "interview",
+   "url": "austinturk/",
+   "official_url": "https://www.criminologystories.com/austinturk",
+   "keywords": [
+    "criminology theory",
+    "conflict",
+    "criminalization",
+    "South Africa",
+    "policing",
+    "political crime",
+    "death penalty"
+   ],
+   "portrait": "assets/portraits/austinturk.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "355c5c8caaab867b0e0e69f8de048ce70dfdf299c84fb677d04be123a19dd76c",
+   "transcript_markdown": "transcripts/austinturk.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "austinturk#1",
+     "video_url": "https://www.youtube.com/watch?v=NjOxyDt_mUk",
+     "caption": "With Richard Moran and Hugh Barlow (1996)",
+     "interviewers": "Richard Moran; Hugh Barlow",
+     "year": 1996,
+     "length": "0:45:42",
+     "transcript_words": 6914
+    }
+   ]
+  },
+  {
+   "slug": "brendandooley",
+   "name": "Brendan Dooley",
+   "type": "interview",
+   "url": "brendandooley/",
+   "official_url": "https://www.criminologystories.com/brendandooley",
+   "keywords": [
+    "Oral History Criminology Project",
+    "intellectual history",
+    "American Society of Criminology",
+    "oral history methodology",
+    "sociology of knowledge"
+   ],
+   "portrait": "assets/portraits/brendandooley.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "4be05f84d45f96e1037cf2dfea2cb38e31aec5cec6559ccaf1c8988f1accbee3",
+   "transcript_markdown": "transcripts/brendandooley.md",
+   "arweave_tx": null,
+   "in_gallery": false,
+   "recordings": [
+    {
+     "id": "brendandooley#1",
+     "video_url": "https://www.youtube.com/watch?v=krPQcjXFAMg",
+     "caption": "With Marco Calaresu (2026)",
+     "interviewers": "Marco Calaresu",
+     "year": 2026,
+     "length": "0:59:57",
+     "transcript_words": 8739
+    }
+   ]
+  },
+  {
+   "slug": "candacekruttschnitt",
+   "name": "Candace Kruttschnitt",
+   "type": "interview",
+   "url": "candacekruttschnitt/",
+   "official_url": "https://www.criminologystories.com/candacekruttschnitt",
+   "keywords": [
+    "University of California at Berkeley",
+    "Yale University",
+    "Donald Black",
+    "gender and crime",
+    "sentencing",
+    "imprisonment of women",
+    "women’s experiences with violence and as crime victims",
+    "the Netherlands"
+   ],
+   "portrait": "assets/portraits/candacekruttschnitt.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "9d3a3dd1008b55e07598d272222e9a73ca32b55cdc82984f7616ce256624ef09",
+   "transcript_markdown": "transcripts/candacekruttschnitt.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "candacekruttschnitt#1",
+     "video_url": "https://www.youtube.com/watch?v=EFOApkgY1zE",
+     "caption": "With Sally Simpson (2017)",
+     "interviewers": "Sally Simpson",
+     "year": 2017,
+     "length": "0:25:58",
+     "transcript_words": 3618
+    }
+   ]
+  },
+  {
+   "slug": "cassia-spohn",
+   "name": "Cassia Spohn",
+   "type": "interview",
+   "url": "cassia-spohn/",
+   "official_url": "https://www.criminologystories.com/cassia-spohn",
+   "keywords": [
+    "University of Nebraska",
+    "Arizona State University",
+    "judicial decision-making",
+    "The Color of Justice (race, ethnicity, and crime)",
+    "police and prosecution response to sexual assault",
+    "plea-bargaining decisions",
+    "rape law reform",
+    "sentencing policy and reform"
+   ],
+   "portrait": "assets/portraits/cassia-spohn.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "9c33f9d7158044763dc8e33899151a1b1f8d02d4721c20fe21fe83ddfdeb0190",
+   "transcript_markdown": "transcripts/cassia-spohn.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "cassia-spohn#1",
+     "video_url": "https://www.youtube.com/watch?v=dBffxr5jdfw",
+     "caption": "With Eryn Nicole O’Neal (2019)",
+     "interviewers": "Eryn Nicole O’Neal",
+     "year": 2019,
+     "length": "0:50:05",
+     "transcript_words": 5783
+    }
+   ]
+  },
+  {
+   "slug": "cathy-spatz-widom",
+   "name": "Cathy Spatz Widom",
+   "type": "interview",
+   "url": "cathy-spatz-widom/",
+   "official_url": "https://www.criminologystories.com/cathy-spatz-widom",
+   "keywords": [
+    "childhood abuse and neglect",
+    "family violence",
+    "Brandeis University",
+    "Harvard University",
+    "Indiana University",
+    "University of Albany",
+    "Rutgers University",
+    "John Jay College of Criminal Justice",
+    "psychology/psychiatry",
+    "Broadmoor Hospital (UK)",
+    "Stockholm Prize"
+   ],
+   "portrait": "assets/portraits/cathy-spatz-widom.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "ef7fccac0a8c7127bbb282b8d726c5ed7dc1bdf11109caac4c740a16bd9edbb8",
+   "transcript_markdown": "transcripts/cathy-spatz-widom.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "cathy-spatz-widom#1",
+     "video_url": "https://www.youtube.com/watch?v=05ESRMVgpC0",
+     "caption": "With Amie M. Schuck (2024)",
+     "interviewers": "Amie M. Schuck",
+     "year": 2024,
+     "length": "1:04:49",
+     "transcript_words": 6949
+    }
+   ]
+  },
+  {
+   "slug": "charlesrtittle",
+   "name": "Charles R. Tittle",
+   "type": "interview",
+   "url": "charlesrtittle/",
+   "official_url": "https://www.criminologystories.com/charlesrtittle",
+   "keywords": [
+    "control-balance theory",
+    "deterrence and control theory",
+    "theory testing",
+    "Jack Gibbs",
+    "social order in prison",
+    "criminology and biology",
+    "policy"
+   ],
+   "portrait": "assets/portraits/charlesrtittle.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "e1ad63455526acc242c230da2eafb9e746768d3664c7f15ac0494b7cee7a8113",
+   "transcript_markdown": "transcripts/charlesrtittle.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "charlesrtittle#1",
+     "video_url": "https://www.youtube.com/watch?v=CMX7pPgVvbY",
+     "caption": "With Brendan Dooley (2012)",
+     "interviewers": "Brendan Dooley",
+     "year": 2012,
+     "length": "1:07:00",
+     "transcript_words": 7799
+    }
+   ]
+  },
+  {
+   "slug": "charleswellford",
+   "name": "Charles Wellford",
+   "type": "interview",
+   "url": "charleswellford/",
+   "official_url": "https://www.criminologystories.com/charleswellford",
+   "keywords": [
+    "USA",
+    "National Academy of Sciences",
+    "sentencing",
+    "crime measurement",
+    "firearms and policing"
+   ],
+   "portrait": "assets/portraits/charleswellford.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "75e6f507a91b25fd096989c8d1799c9aed78658cef0d69f14b5ab412e0f151cc",
+   "transcript_markdown": "transcripts/charleswellford.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "charleswellford#1",
+     "video_url": "https://www.youtube.com/watch?v=hh8JwXB1vxw",
+     "caption": "With Brendan Dooley (2012)",
+     "interviewers": "Brendan Dooley",
+     "year": 2012,
+     "length": "1:16:20",
+     "transcript_words": 10666
+    }
+   ]
+  },
+  {
+   "slug": "cherylmaxson",
+   "name": "Cheryl Maxson",
+   "type": "interview",
+   "url": "cherylmaxson/",
+   "official_url": "https://www.criminologystories.com/cherylmaxson",
+   "keywords": [
+    "University of Southern California",
+    "University of California Irvine",
+    "youth violence",
+    "juvenile justice",
+    "policing street gangs",
+    "program evaluation",
+    "civil gang injunctions",
+    "program evaluation",
+    "Eurogang Project"
+   ],
+   "portrait": "assets/portraits/cherylmaxson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "6239f08d0bca5e9be351ac9011434da6fe5e35de6a140a9f1083fb7029296dbd",
+   "transcript_markdown": "transcripts/cherylmaxson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "cherylmaxson#1",
+     "video_url": "https://www.youtube.com/watch?v=uJTw_Eox_n0",
+     "caption": "With Brendan Dooley (2017)",
+     "interviewers": "Brendan Dooley",
+     "year": 2017,
+     "length": "1:02:20",
+     "transcript_words": 7568
+    }
+   ]
+  },
+  {
+   "slug": "christopheruggen",
+   "name": "Christopher Uggen",
+   "type": "interview",
+   "url": "christopheruggen/",
+   "official_url": "https://www.criminologystories.com/christopheruggen",
+   "keywords": [
+    "public criminology",
+    "felony disenfranchisement",
+    "collateral consequences of criminal records",
+    "reentry",
+    "desistence over the life-course",
+    "sexual harassment",
+    "health",
+    "and genocide"
+   ],
+   "portrait": "assets/portraits/christopheruggen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "3047a261258551f0b99ca4dab13b8a7617f698ca12398e09220d4bde006f41d1",
+   "transcript_markdown": "transcripts/christopheruggen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "christopheruggen#1",
+     "video_url": "https://www.youtube.com/watch?v=lIJrGwu-tXM",
+     "caption": "With Sarah Shannon (2023)",
+     "interviewers": "Sarah Shannon",
+     "year": 2023,
+     "length": "0:58:27",
+     "transcript_words": 7164
+    }
+   ]
+  },
+  {
+   "slug": "craighemmens",
+   "name": "Craig Hemmens",
+   "type": "interview",
+   "url": "craighemmens/",
+   "official_url": "https://www.criminologystories.com/craighemmens",
+   "keywords": [
+    "justice",
+    "corrections",
+    "Bruce Springsteen and social justice",
+    "voyeurism"
+   ],
+   "portrait": "assets/portraits/craighemmens.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "545766b0bfa30b5a137488434d195bd00a91a25065475b66caf6f35110951422",
+   "transcript_markdown": "transcripts/craighemmens.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "craighemmens#1",
+     "video_url": "https://www.youtube.com/watch?v=9-E-zdHDiGA",
+     "caption": "With Mary Stohr (2025)",
+     "interviewers": "Mary Stohr",
+     "year": 2025,
+     "length": "0:43:09",
+     "transcript_words": 6322
+    }
+   ]
+  },
+  {
+   "slug": "crayjeffery",
+   "name": "C. Ray Jeffery",
+   "type": "interview",
+   "url": "crayjeffery/",
+   "official_url": "https://www.criminologystories.com/crayjeffery",
+   "keywords": [
+    "Crime Prevention Through Environmental Design (CPTED)",
+    "biological theory",
+    "training at Indiana University",
+    "genetic influences on criminality"
+   ],
+   "portrait": "assets/portraits/crayjeffery.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "68b52225f5af2c29304438c9ef69717a0bb08887e19c13387ada5c2db36fb043",
+   "transcript_markdown": "transcripts/crayjeffery.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "crayjeffery#1",
+     "video_url": "https://www.youtube.com/watch?v=vaaCAWOWUbk",
+     "caption": "With Diana Fishbein (1996)",
+     "interviewers": "Diana Fishbein",
+     "year": 1996,
+     "length": "1:00:45",
+     "transcript_words": 8636
+    }
+   ]
+  },
+  {
+   "slug": "cronaldhuff",
+   "name": "C. Ronald Huff",
+   "type": "interview",
+   "url": "cronaldhuff/",
+   "official_url": "https://www.criminologystories.com/cronaldhuff",
+   "keywords": [
+    "USA",
+    "Ohio State",
+    "corrections",
+    "youth gang research",
+    "wrongful convictions"
+   ],
+   "portrait": "assets/portraits/cronaldhuff.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "436195376eba37aa17cb1cd0ec7d35058d80c640d1259e671edb69acef21c701",
+   "transcript_markdown": "transcripts/cronaldhuff.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "cronaldhuff#1",
+     "video_url": "https://www.youtube.com/watch?v=MxeojoVUR98",
+     "caption": "With Brent Smith (2012)",
+     "interviewers": "Brent Smith",
+     "year": 2012,
+     "length": "1:04:39",
+     "transcript_words": 10772
+    }
+   ]
+  },
+  {
+   "slug": "danglaser",
+   "name": "Dan Glaser",
+   "type": "interview",
+   "url": "danglaser/",
+   "official_url": "https://www.criminologystories.com/danglaser",
+   "keywords": [
+    "Corrections",
+    "prison research",
+    "drug treatment",
+    "the split between sociology and criminal justice"
+   ],
+   "portrait": "assets/portraits/danglaser.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0f857ae6319d1b2600faf2884f22e26ca96a928a6a1c5178bed4c858aed4ed81",
+   "transcript_markdown": "transcripts/danglaser.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "danglaser#1",
+     "video_url": "https://www.youtube.com/watch?v=1UdV8W41jEo",
+     "caption": "With Edith Flynn (1996)",
+     "interviewers": "Edith Flynn",
+     "year": 1996,
+     "length": "0:49:00",
+     "transcript_words": 5700
+    }
+   ]
+  },
+  {
+   "slug": "danielnagin",
+   "name": "Daniel Nagin",
+   "type": "interview",
+   "url": "danielnagin/",
+   "official_url": "https://www.criminologystories.com/danielnagin",
+   "keywords": [
+    "deterrence",
+    "corrections",
+    "heterogeneity in offending",
+    "imprisonment and crime",
+    "research influencing policy"
+   ],
+   "portrait": "assets/portraits/danielnagin.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "4b7b4a64bd7823cae258ac1ae8bbb47083374b944a47d56e4482069d2e05152f",
+   "transcript_markdown": "transcripts/danielnagin.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "danielnagin#1",
+     "video_url": "https://www.youtube.com/watch?v=Rki-xk_yp0Q",
+     "caption": "With Cheryl Lero Jonson (2012)",
+     "interviewers": "Cheryl Lero Jonson",
+     "year": 2012,
+     "length": "0:28:35",
+     "transcript_words": 3554
+    }
+   ]
+  },
+  {
+   "slug": "danmears",
+   "name": "Dan Mears",
+   "type": "interview",
+   "url": "danmears/",
+   "official_url": "https://www.criminologystories.com/danmears",
+   "keywords": [
+    "University of Texas-Austin",
+    "criminal justice reform",
+    "deterrence theory",
+    "Florida State University",
+    "criminal justice policy",
+    "public criminology",
+    "evaluation research"
+   ],
+   "portrait": "assets/portraits/danmears.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "88595512598a60960b322a4af8e8a5263133dc656392582b4a71b98911423e5c",
+   "transcript_markdown": "transcripts/danmears.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "danmears#1",
+     "video_url": "https://www.youtube.com/watch?v=T8UtmFt_eGY",
+     "caption": "With Brendan Dooley (2025)",
+     "interviewers": "Brendan Dooley",
+     "year": 2025,
+     "length": "1:26:23",
+     "transcript_words": 13450
+    }
+   ]
+  },
+  {
+   "slug": "davidfarrington",
+   "name": "David Farrington",
+   "type": "interview",
+   "url": "davidfarrington/",
+   "official_url": "https://www.criminologystories.com/davidfarrington",
+   "keywords": [
+    "England",
+    "developmental research",
+    "Cambridge longitudinal study",
+    "European and American criminology",
+    "research collaborations"
+   ],
+   "portrait": "assets/portraits/davidfarrington.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "948fe5899a95c49547277f9be33df332627631321bbd080c3a1b001a741b80b5",
+   "transcript_markdown": "transcripts/davidfarrington.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "davidfarrington#1",
+     "video_url": "https://www.youtube.com/watch?v=Ulh1Ajwmftc",
+     "caption": "With Rolf Loeber (1997)",
+     "interviewers": "Rolf Loeber",
+     "year": 1997,
+     "length": "0:29:18",
+     "transcript_words": 5013
+    }
+   ]
+  },
+  {
+   "slug": "davidfgreenberg",
+   "name": "David F. Greenberg",
+   "type": "interview",
+   "url": "davidfgreenberg/",
+   "official_url": "https://www.criminologystories.com/davidfgreenberg",
+   "keywords": [
+    "University of Chicago",
+    "Columbia College",
+    "Struggle for Justice",
+    "Committee for the Study of Incarceration",
+    "Andrew von Hirsch",
+    "Caleb Foote",
+    "John Irwin",
+    "New York University",
+    "Carnegie Mellon University",
+    "incapacitation",
+    "prediction",
+    "rehabilitation",
+    "deterrence",
+    "linear panel analysis",
+    "quantitative methodology",
+    "age distribution of crime",
+    "crime over the life course",
+    "strain theory",
+    "Travis Hirschi",
+    "Donald Black",
+    "homosexuality",
+    "Marxism and other explanations of crime"
+   ],
+   "portrait": "assets/portraits/davidfgreenberg.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "d11d54c3ab2615d9c7d1f32f2a78fbd7fd6231f744cc9b04890203c80f7bee7c",
+   "transcript_markdown": "transcripts/davidfgreenberg.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "davidfgreenberg#1",
+     "video_url": "https://www.youtube.com/watch?v=8iAN6aG-5kE",
+     "caption": "With Brendan Dooley (2017)",
+     "interviewers": "Brendan Dooley",
+     "year": 2017,
+     "length": "1:57:42",
+     "transcript_words": 15478
+    }
+   ]
+  },
+  {
+   "slug": "davidlcarter",
+   "name": "David L. Carter",
+   "type": "interview",
+   "url": "davidlcarter/",
+   "official_url": "https://www.criminologystories.com/davidlcarter",
+   "keywords": [
+    "Kansas City Police Department",
+    "Sam Houston State University",
+    "Michigan State University",
+    "community policing",
+    "intelligence-led policing",
+    "homicide investigation",
+    "policy research",
+    "Academy of Criminal Justice Sciences"
+   ],
+   "portrait": "assets/portraits/davidlcarter.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c13db0b3659977a2a71e2af3766935f1ed208785cc8a9477547d4cc3a4d3509b",
+   "transcript_markdown": "transcripts/davidlcarter.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "davidlcarter#1",
+     "video_url": "https://www.youtube.com/watch?v=T9gWQwbxYZY",
+     "caption": "With Jeremy Carter (2017)",
+     "interviewers": "Jeremy Carter",
+     "year": 2017,
+     "length": "0:56:00",
+     "transcript_words": 7985
+    }
+   ]
+  },
+  {
+   "slug": "davidmcdowall",
+   "name": "David McDowall",
+   "type": "interview",
+   "url": "davidmcdowall/",
+   "official_url": "https://www.criminologystories.com/davidmcdowall",
+   "keywords": [
+    "State University of New York at Albany",
+    "measurement of crime over time",
+    "firearms",
+    "gun research",
+    "victimology",
+    "statistical methods",
+    "policy research"
+   ],
+   "portrait": "assets/portraits/davidmcdowall.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0f095f8d8bb03fa493e609177d8765fb2834c251fdc44486d97a56981c3578fd",
+   "transcript_markdown": "transcripts/davidmcdowall.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "davidmcdowall#1",
+     "video_url": "https://www.youtube.com/watch?v=LrgcW2doioM",
+     "caption": "With Brendan Dooley (2023)",
+     "interviewers": "Brendan Dooley",
+     "year": 2023,
+     "length": "0:59:46",
+     "transcript_words": 7589
+    }
+   ]
+  },
+  {
+   "slug": "davidweisburd",
+   "name": "David Weisburd",
+   "type": "interview",
+   "url": "davidweisburd/",
+   "official_url": "https://www.criminologystories.com/davidweisburd",
+   "keywords": [
+    "mentors at Yale",
+    "community policing research",
+    "Rutgers",
+    "Hot Spots experiment",
+    "Hebrew University",
+    "place-based criminology"
+   ],
+   "portrait": "assets/portraits/davidweisburd.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "d04378d3e1a073d44e487635b5bf58c7c4ab80daebc77948470ea6e2cfcf75b5",
+   "transcript_markdown": "transcripts/davidweisburd.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "davidweisburd#1",
+     "video_url": "https://www.youtube.com/watch?v=WBpPPYVmZPc",
+     "caption": "With Cynthia Lum (2013)",
+     "interviewers": "Cynthia Lum",
+     "year": 2013,
+     "length": "1:12:53",
+     "transcript_words": 11895
+    }
+   ]
+  },
+  {
+   "slug": "delbertelliott",
+   "name": "Delbert Elliott",
+   "type": "interview",
+   "url": "delbertelliott/",
+   "official_url": "https://www.criminologystories.com/delbertelliott",
+   "keywords": [
+    "strain theory",
+    "integrated theory",
+    "interdisciplinary survey research",
+    "longitudinal research",
+    "delinquency"
+   ],
+   "portrait": "assets/portraits/delbertelliott.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "cd18d307cdf9d6c443e96ad95619a842db831b836acbec12071d5f9b8317d8e6",
+   "transcript_markdown": "transcripts/delbertelliott.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "delbertelliott#1",
+     "video_url": "https://www.youtube.com/watch?v=ztMDUy963B0",
+     "caption": "With D. Wayne Osgood (2011)",
+     "interviewers": "D. Wayne Osgood",
+     "year": 2011,
+     "length": "0:59:21",
+     "transcript_words": 8028
+    }
+   ]
+  },
+  {
+   "slug": "denisegottfredson",
+   "name": "Denise Gottfredson",
+   "type": "interview",
+   "url": "denisegottfredson/",
+   "official_url": "https://www.criminologystories.com/denisegottfredson",
+   "keywords": [
+    "school environment and crime",
+    "victimization",
+    "delinquency",
+    "policy-oriented research",
+    "experimental design"
+   ],
+   "portrait": "assets/portraits/denisegottfredson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "eb076cde2de43072bb507f3f68e42131727a36b48c5eb20986e36b33faf912b4",
+   "transcript_markdown": "transcripts/denisegottfredson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "denisegottfredson#1",
+     "video_url": "https://www.youtube.com/watch?v=SKKR8yMQwjA",
+     "caption": "With Allison Payne (2015)",
+     "interviewers": "Allison Payne",
+     "year": 2015,
+     "length": "0:59:49",
+     "transcript_words": 7276
+    }
+   ]
+  },
+  {
+   "slug": "dinasiegel",
+   "name": "Dina Siegel",
+   "type": "interview",
+   "url": "dinasiegel/",
+   "official_url": "https://www.criminologystories.com/dinasiegel",
+   "keywords": [
+    "The Netherlands",
+    "anthropological approach",
+    "ethnography",
+    "organized crime",
+    "migration",
+    "human trafficking",
+    "European Society of Criminology",
+    "diamond smuggling",
+    "cultural criminology",
+    "terrorism",
+    "crime and music"
+   ],
+   "portrait": "assets/portraits/dinasiegel.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "b1541a9c1e96da049388a9eb438e628aa3f85781fc867dd73e00dddf1c409f48",
+   "transcript_markdown": "transcripts/dinasiegel.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "dinasiegel#1",
+     "video_url": "https://www.youtube.com/watch?v=b3O7U4QNHtY",
+     "caption": "With Jay Albanese (2015)",
+     "interviewers": "Jay Albanese",
+     "year": 2015,
+     "length": "0:23:33",
+     "transcript_words": 3440
+    }
+   ]
+  },
+  {
+   "slug": "donaldblack",
+   "name": "Donald Black",
+   "type": "interview",
+   "url": "donaldblack/",
+   "official_url": "https://www.criminologystories.com/donaldblack",
+   "keywords": [
+    "Yale University",
+    "police conduct",
+    "behavior of law",
+    "sociology of knowledge",
+    "pure sociology",
+    "social structure",
+    "social control",
+    "theory in sociology and criminology"
+   ],
+   "portrait": "assets/portraits/donaldblack.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "39718edcacc811d68b18f43be16af02ff06e1cbabe078b3c59a3daa4d523cc64",
+   "transcript_markdown": "transcripts/donaldblack.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "donaldblack#1",
+     "video_url": "https://www.youtube.com/watch?v=yQ-gva03AHY",
+     "caption": "With Brendan Dooley (2015)",
+     "interviewers": "Brendan Dooley",
+     "year": 2015,
+     "length": "1:44:56",
+     "transcript_words": 13794
+    }
+   ]
+  },
+  {
+   "slug": "donalmacnamara",
+   "name": "Donal MacNamara",
+   "type": "interview",
+   "url": "donalmacnamara/",
+   "official_url": "https://www.criminologystories.com/donalmacnamara",
+   "keywords": [
+    "Founding of American Society of Criminology",
+    "editor Criminology Studies at Columbia and New York University",
+    "emergence of the field (professional organizations and departments)"
+   ],
+   "portrait": "assets/portraits/donalmacnamara.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "2010719347069f807c2381c7742a00baa62e96aab7e9f4c662653b0aadaf396d",
+   "transcript_markdown": "transcripts/donalmacnamara.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "donalmacnamara#1",
+     "video_url": "https://www.youtube.com/watch?v=SPimr_bBhP4",
+     "caption": "With Barbara Raffel Price (1996)",
+     "interviewers": "Barbara Raffel Price",
+     "year": 1996,
+     "length": "0:35:14",
+     "transcript_words": 6308
+    }
+   ]
+  },
+  {
+   "slug": "dongottfredson",
+   "name": "Don Gottfredson",
+   "type": "interview",
+   "url": "dongottfredson/",
+   "official_url": "https://www.criminologystories.com/dongottfredson",
+   "keywords": [
+    "Corrections",
+    "starting the School of Criminal Justice at Rutgers University",
+    "growth of criminal justice from sociology",
+    "decision making processes in criminal justice"
+   ],
+   "portrait": "assets/portraits/dongottfredson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "15cde3eefaea871fe50a7bb9105fcad8399cad33de2eaa0de1eb1eedbba4360b",
+   "transcript_markdown": "transcripts/dongottfredson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "dongottfredson#1",
+     "video_url": "https://www.youtube.com/watch?v=sMOnPNthVdM",
+     "caption": "With Michael Gottfredson (1996)",
+     "interviewers": "Michael Gottfredson",
+     "year": 1996,
+     "length": "1:04:44",
+     "transcript_words": 8944
+    }
+   ]
+  },
+  {
+   "slug": "dorothybracey",
+   "name": "Dorothy Bracey",
+   "type": "interview",
+   "url": "dorothybracey/",
+   "official_url": "https://www.criminologystories.com/dorothybracey",
+   "keywords": [
+    "policing",
+    "functional approach to studying police corruption",
+    "qualitative research in criminal justice",
+    "studying at Harvard University"
+   ],
+   "portrait": "assets/portraits/dorothybracey.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "59efff6dd5306c8455fd9064af49813dc1f94ace6fdcf5ddc40ef010c8288493",
+   "transcript_markdown": "transcripts/dorothybracey.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "dorothybracey#1",
+     "video_url": "https://www.youtube.com/watch?v=mGNLyAmuZJs",
+     "caption": "With Donna Hale (1997)",
+     "interviewers": "Donna Hale",
+     "year": 1997,
+     "length": "1:04:56",
+     "transcript_words": 9499
+    }
+   ]
+  },
+  {
+   "slug": "dwayneosgood",
+   "name": "D. Wayne Osgood",
+   "type": "interview",
+   "url": "dwayneosgood/",
+   "official_url": "https://www.criminologystories.com/dwayneosgood",
+   "keywords": [
+    "University of Colorado",
+    "University of Michigan",
+    "Boys Town",
+    "University of Nebraska",
+    "unstructured time",
+    "Penn State University",
+    "peer networks",
+    "research methodology"
+   ],
+   "portrait": "assets/portraits/dwayneosgood.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "aedaaa125513085f9fae2cbca83a424e9bd54468eb94e1f006c53f50b85af500",
+   "transcript_markdown": "transcripts/dwayneosgood.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "dwayneosgood#1",
+     "video_url": "https://www.youtube.com/watch?v=Zf9QbbmnkW4",
+     "caption": "With Derek Kreager (2019)",
+     "interviewers": "Derek Kreager",
+     "year": 2019,
+     "length": "1:23:20",
+     "transcript_words": 12034
+    }
+   ]
+  },
+  {
+   "slug": "edwardlatessa",
+   "name": "Edward Latessa",
+   "type": "interview",
+   "url": "edwardlatessa/",
+   "official_url": "https://www.criminologystories.com/edwardlatessa",
+   "keywords": [
+    "Ohio State University",
+    "University of Cincinnati",
+    "corrections",
+    "community corrections",
+    "policy research",
+    "program evaluation",
+    "recidivism",
+    "offender rehabilitation",
+    "Simon Dinitz",
+    "Harry Allen",
+    "Academy of Criminal Justice Sciences",
+    "American Society of Criminology"
+   ],
+   "portrait": "assets/portraits/edwardlatessa.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "acfbc86869565a7e26e7b608f325d4c3bec0ddc36d4742a259624ea3b30a6889",
+   "transcript_markdown": "transcripts/edwardlatessa.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "edwardlatessa#1",
+     "video_url": "https://www.youtube.com/watch?v=gPGzOFNUPTg",
+     "caption": "With Alexandra Holsinger (2017)",
+     "interviewers": "Alexandra Holsinger",
+     "year": 2017,
+     "length": "0:51:13",
+     "transcript_words": 7566
+    }
+   ]
+  },
+  {
+   "slug": "elenalarrauri",
+   "name": "Elena Larrauri",
+   "type": "interview",
+   "url": "elenalarrauri/",
+   "official_url": "https://www.criminologystories.com/elenalarrauri",
+   "keywords": [
+    "Spain",
+    "gender violence",
+    "discrimination",
+    "offender re-integration",
+    "criminal records",
+    "criminology in Europe"
+   ],
+   "portrait": "assets/portraits/elenalarrauri.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "161cc608323a4c0dee38b9ee5e635b25355250f5300ffc3487de1e00e6782380",
+   "transcript_markdown": "transcripts/elenalarrauri.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "elenalarrauri#1",
+     "video_url": "https://www.youtube.com/watch?v=KFzxtkWiPsY",
+     "caption": "With Jay Albanese (2015)",
+     "interviewers": "Jay Albanese",
+     "year": 2015,
+     "length": "0:27:07",
+     "transcript_words": 3876
+    }
+   ]
+  },
+  {
+   "slug": "emarkwarr",
+   "name": "E. Mark Warr",
+   "type": "interview",
+   "url": "emarkwarr/",
+   "official_url": "https://www.criminologystories.com/emarkwarr",
+   "keywords": [
+    "USA",
+    "criminology",
+    "peer influence and delinquency",
+    "social reactions to crime"
+   ],
+   "portrait": "assets/portraits/emarkwarr.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c862e4d83a1a465cc9eccbdab2fd837e865cc0c9cc5f8aca9084742b2726cff5",
+   "transcript_markdown": "transcripts/emarkwarr.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "emarkwarr#1",
+     "video_url": "https://www.youtube.com/watch?v=YY6WtAdZFpo",
+     "caption": "With Brendan Dooley (2014)",
+     "interviewers": "Brendan Dooley",
+     "year": 2014,
+     "length": "1:05:23",
+     "transcript_words": 8644
+    }
+   ]
+  },
+  {
+   "slug": "ernestosavona",
+   "name": "Ernesto Savona",
+   "type": "interview",
+   "url": "ernestosavona/",
+   "official_url": "https://www.criminologystories.com/ernestosavona",
+   "keywords": [
+    "Italy",
+    "criminology",
+    "law",
+    "transnational crime",
+    "organized crime"
+   ],
+   "portrait": "assets/portraits/ernestosavona.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "475c44ac21da468d0af22fe73b51acb3697b27f4539d3c8ee64300dddedc6c09",
+   "transcript_markdown": "transcripts/ernestosavona.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "ernestosavona#1",
+     "video_url": "https://www.youtube.com/watch?v=vDPAERnoigk",
+     "caption": "With Jay Albanese (2012)",
+     "interviewers": "Jay Albanese",
+     "year": 2012,
+     "length": "0:24:23",
+     "transcript_words": 3508
+    }
+   ]
+  },
+  {
+   "slug": "finnaageesbensen",
+   "name": "Finn-Aage Esbensen",
+   "type": "interview",
+   "url": "finnaageesbensen/",
+   "official_url": "https://www.criminologystories.com/finnaageesbensen",
+   "keywords": [
+    "University of Colorado Boulder",
+    "University of Nebraska Omaha",
+    "University of Missouri St. Louis",
+    "youth violence",
+    "Denmark",
+    "Behavioral Research Institute",
+    "Gang Resistance Education and Training (G.R.E.A.T.) Program",
+    "criminology",
+    "gang transitions",
+    "youth gangs in international perspective"
+   ],
+   "portrait": "assets/portraits/finnaageesbensen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "e8469e2150e52245697ef0b39c2c4fba6007861e0d456e47f2b3a5ffda58100c",
+   "transcript_markdown": "transcripts/finnaageesbensen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "finnaageesbensen#1",
+     "video_url": "https://www.youtube.com/watch?v=NieBW6jsO3c",
+     "caption": "With Dana Peterson (2019)",
+     "interviewers": "Dana Peterson",
+     "year": 2019,
+     "length": "1:29:44",
+     "transcript_words": 11642
+    }
+   ]
+  },
+  {
+   "slug": "francistcullen",
+   "name": "Francis T. Cullen",
+   "type": "interview",
+   "url": "francistcullen/",
+   "official_url": "https://www.criminologystories.com/francistcullen",
+   "keywords": [
+    "Columbia University",
+    "Richard Cloward",
+    "criminological theory",
+    "corrections and rehabilitation",
+    "University of Cincinnati",
+    "white collar and corporate crime"
+   ],
+   "portrait": "assets/portraits/francistcullen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "fd21bb95b9790bb3bf19406ec82dab148bc1066a45f4712b24e2c7e736535679",
+   "transcript_markdown": "transcripts/francistcullen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "francistcullen#1",
+     "video_url": "https://www.youtube.com/watch?v=R2BSfIl2JMQ",
+     "caption": "With Cheryl Lero Jonson (2022)",
+     "interviewers": "Cheryl Lero Jonson",
+     "year": 2022,
+     "length": "1:30:04",
+     "transcript_words": 13571
+    }
+   ]
+  },
+  {
+   "slug": "francoferracuti",
+   "name": "Franco Ferracuti",
+   "type": "panel",
+   "url": "francoferracuti/",
+   "official_url": "https://www.criminologystories.com/francoferracuti",
+   "keywords": [
+    "Italy",
+    "identifying and measuring the subculture of violence"
+   ],
+   "portrait": "assets/portraits/francoferracuti.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "21fd782e644cc4ec09ab3b00a367ad2423d78a72ba50862b0876079957f6dc2e",
+   "transcript_markdown": "transcripts/francoferracuti.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "francoferracuti#memorial-panel",
+     "type": "Memorial panel",
+     "video_url": "https://www.youtube.com/watch?v=7sPSntuFHFo",
+     "caption": "Remembered: Panel Discussion with Gerhard Mueller, Simon Dinitz, Marshall Clinard and Marvin Wolfgang (1996)",
+     "participants": "Gerhard Mueller; Simon Dinitz; Marshall Clinard; Marvin Wolfgang",
+     "year": 1996,
+     "length": "0:50:13",
+     "transcript_words": 7172
+    }
+   ]
+  },
+  {
+   "slug": "frankehagan",
+   "name": "Frank E. Hagan",
+   "type": "interview",
+   "url": "frankehagan/",
+   "official_url": "https://www.criminologystories.com/frankehagan",
+   "keywords": [
+    "criminology",
+    "research methods",
+    "Pittsburgh",
+    "Maryland",
+    "Cleveland",
+    "organized crime",
+    "political crime",
+    "white collar crime",
+    "writing"
+   ],
+   "portrait": "assets/portraits/frankehagan.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "ad1d86a89ccbde3ce653a4f8d179889463086c7f059b317670fce8cffd0b807e",
+   "transcript_markdown": "transcripts/frankehagan.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "frankehagan#1",
+     "video_url": "https://www.youtube.com/watch?v=pe3E-MoVPHs",
+     "caption": "With Jay Albanese (2018)",
+     "interviewers": "Jay Albanese",
+     "year": 2018,
+     "length": "0:41:47",
+     "transcript_words": 6748
+    }
+   ]
+  },
+  {
+   "slug": "franklinzimring",
+   "name": "Franklin Zimring",
+   "type": "interview",
+   "url": "franklinzimring/",
+   "official_url": "https://www.criminologystories.com/franklinzimring",
+   "keywords": [
+    "University of Chicago",
+    "University of California at Berkeley",
+    "law",
+    "deterrence",
+    "capital punishment",
+    "violence",
+    "juvenile crime",
+    "police killings",
+    "comparative criminal justice",
+    "criminal justice policy"
+   ],
+   "portrait": "assets/portraits/franklinzimring.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "511e4b937d3386ed829a42caa339910132a238653a10d29985bb80a992393139",
+   "transcript_markdown": "transcripts/franklinzimring.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "franklinzimring#1",
+     "video_url": "https://www.youtube.com/watch?v=Zsmolj6V16U",
+     "caption": "With Brendan Dooley (2016)",
+     "interviewers": "Brendan Dooley",
+     "year": 2016,
+     "length": "1:39:39",
+     "transcript_words": 10815
+    }
+   ]
+  },
+  {
+   "slug": "frankscarpitti",
+   "name": "Frank Scarpitti",
+   "type": "interview",
+   "url": "frankscarpitti/",
+   "official_url": "https://www.criminologystories.com/frankscarpitti",
+   "keywords": [
+    "Ohio State",
+    "Walter Reckless",
+    "University of Delaware",
+    "containment Theory",
+    "community mental health",
+    "organized crime",
+    "community mental health movement"
+   ],
+   "portrait": "assets/portraits/frankscarpitti.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "8ad7bd99dd0297b042442a6770ed223b92eebd6ca12bde584717819bb6c50345",
+   "transcript_markdown": "transcripts/frankscarpitti.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "frankscarpitti#1",
+     "video_url": "https://www.youtube.com/watch?v=PSdKlrHiuqQ",
+     "caption": "With Brendan Dooley (2011)",
+     "interviewers": "Brendan Dooley",
+     "year": 2011,
+     "length": "1:02:59",
+     "transcript_words": 8085
+    }
+   ]
+  },
+  {
+   "slug": "fredaadler",
+   "name": "Freda Adler",
+   "type": "interview",
+   "url": "fredaadler/",
+   "official_url": "https://www.criminologystories.com/fredaadler",
+   "keywords": [
+    "female criminality",
+    "Book: Sisters in Crime",
+    "international criminology (Nations Not Obsessed with Crime)",
+    "the founding of the School of Criminal Justice at Rutgers University"
+   ],
+   "portrait": "assets/portraits/fredaadler.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "1670896dc5dcdd5484f2ccfdf65ac04ddf8a7a3c248173dae719239fc8f3c0a3",
+   "transcript_markdown": "transcripts/fredaadler.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "fredaadler#1",
+     "video_url": "https://www.youtube.com/watch?v=9a3owIr5EAk",
+     "caption": "With Jay Albanese (1997)",
+     "interviewers": "Jay Albanese",
+     "year": 1997,
+     "length": "0:55:46",
+     "transcript_words": 6624
+    }
+   ]
+  },
+  {
+   "slug": "garycordner",
+   "name": "Gary Cordner",
+   "type": "interview",
+   "url": "garycordner/",
+   "official_url": "https://www.criminologystories.com/garycordner",
+   "keywords": [
+    "Ocean City MD",
+    "St. Michaels MD",
+    "Northeastern University",
+    "Eastern Kentucky University",
+    "Michigan State University",
+    "police administration",
+    "community policing",
+    "Robert Sheehan",
+    "Academy of Criminal Justice Sciences",
+    "Jack Greene",
+    "Larry Hoover"
+   ],
+   "portrait": "assets/portraits/garycordner.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c67238419a5df2bb0a97f42c71cc7fcacb8f26657d09dc347236885ec06ac788",
+   "transcript_markdown": "transcripts/garycordner.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "garycordner#1",
+     "video_url": "https://www.youtube.com/watch?v=_-lQmN7yc3I",
+     "caption": "With AnnMarie Cordner (2018)",
+     "interviewers": "AnnMarie Cordner",
+     "year": 2018,
+     "length": "1:16:50",
+     "transcript_words": 10811
+    }
+   ]
+  },
+  {
+   "slug": "garyjensen",
+   "name": "Gary Jensen",
+   "type": "interview",
+   "url": "garyjensen/",
+   "official_url": "https://www.criminologystories.com/garyjensen",
+   "keywords": [
+    "delinquency",
+    "law and social control",
+    "gender",
+    "religion",
+    "deviance",
+    "Methodology and measurement",
+    "Theory testing",
+    "University of Washington",
+    "Arizona",
+    "and Vanderbilt"
+   ],
+   "portrait": "assets/portraits/garyjensen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "a21328c8c9ad3e64de65c0e0c3a44db8abd9c5f3fe5a28188a807229cfce0bbb",
+   "transcript_markdown": "transcripts/garyjensen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "garyjensen#1",
+     "video_url": "https://www.youtube.com/watch?v=bgnMSDLGzAU",
+     "caption": "With Candice Batton (2015)",
+     "interviewers": "Candice Batton",
+     "year": 2015,
+     "length": "1:11:07",
+     "transcript_words": 9210
+    }
+   ]
+  },
+  {
+   "slug": "garylafree",
+   "name": "Gary LaFree",
+   "type": "interview",
+   "url": "garylafree/",
+   "official_url": "https://www.criminologystories.com/garylafree",
+   "keywords": [
+    "USA",
+    "Indiana University",
+    "Criminal justice processing and legitimacy",
+    "homicide",
+    "global terrorism"
+   ],
+   "portrait": "assets/portraits/garylafree.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "b46227619b1e2ef770f914e4044033c9743b323fcefbffe63d75549965e91cea",
+   "transcript_markdown": "transcripts/garylafree.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "garylafree#1",
+     "video_url": "https://www.youtube.com/watch?v=qTFnr7Jt_Z4",
+     "caption": "With Brendan Dooley (2012)",
+     "interviewers": "Brendan Dooley",
+     "year": 2012,
+     "length": "1:01:36",
+     "transcript_words": 9792
+    }
+   ]
+  },
+  {
+   "slug": "gennarofvito",
+   "name": "Gennaro F. Vito",
+   "type": "interview",
+   "url": "gennarofvito/",
+   "official_url": "https://www.criminologystories.com/gennarofvito",
+   "keywords": [
+    "Ohio State University",
+    "Temple University",
+    "University of Louisville",
+    "Academy of Criminal Justice Sciences",
+    "evaluation research",
+    "criminology",
+    "research methods",
+    "Richard Lundman",
+    "organizational behavior",
+    "capital punishment",
+    "statistics",
+    "Southern Police Institute",
+    "racial profiling",
+    "police leadership"
+   ],
+   "portrait": "assets/portraits/gennarofvito.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "d9f97271fef4d40a343f6c1b470bc0a51c985240cbb4bf240a2285244ead05e7",
+   "transcript_markdown": "transcripts/gennarofvito.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "gennarofvito#1",
+     "video_url": "https://www.youtube.com/watch?v=uAAV5EPHdWo",
+     "caption": "With Brendan Dooley (2018)",
+     "interviewers": "Brendan Dooley",
+     "year": 2018,
+     "length": "1:03:21",
+     "transcript_words": 9746
+    }
+   ]
+  },
+  {
+   "slug": "georgefelkins",
+   "name": "George Felkins",
+   "type": "interview",
+   "url": "georgefelkins/",
+   "official_url": "https://www.criminologystories.com/georgefelkins",
+   "keywords": [
+    "Law enforcement and corrections in the State of California",
+    "Criminal Justice and the demise of the department at University of California Berkeley"
+   ],
+   "portrait": "assets/portraits/georgefelkins.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0331dee01ef508fb1eddedbb92f8a3fc612f35ae1c2741074da70ab27cacc403",
+   "transcript_markdown": "transcripts/georgefelkins.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "georgefelkins#1",
+     "video_url": "https://www.youtube.com/watch?v=x-2O0xvJIKs",
+     "caption": "With Frank Taylor and Harold Becker (1996)",
+     "interviewers": "Frank Taylor; Harold Becker",
+     "year": 1996,
+     "length": "1:12:17",
+     "transcript_words": 9807
+    }
+   ]
+  },
+  {
+   "slug": "geraldwlynch",
+   "name": "Gerald W. Lynch",
+   "type": "interview",
+   "url": "geraldwlynch/",
+   "official_url": "https://www.criminologystories.com/geraldwlynch",
+   "keywords": [
+    "Establishing John Jay College of Criminal Justice",
+    "policing",
+    "international conferences",
+    "surviving 9/11",
+    "curriculum for policing and human dignity."
+   ],
+   "portrait": "assets/portraits/geraldwlynch.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "341357ad934a2bf22c2e8ef0624faa75e683297873573f8baf89bd37197081b9",
+   "transcript_markdown": "transcripts/geraldwlynch.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "geraldwlynch#1",
+     "video_url": "https://www.youtube.com/watch?v=9d0S6gtccE8",
+     "caption": "With Todd Clear (2003)",
+     "interviewers": "Todd Clear",
+     "year": 2003,
+     "length": "0:44:23",
+     "transcript_words": 7170
+    }
+   ]
+  },
+  {
+   "slug": "gerhardowmueller",
+   "name": "Gerhard O. W. Mueller",
+   "type": "interview",
+   "url": "gerhardowmueller/",
+   "official_url": "https://www.criminologystories.com/gerhardowmueller",
+   "keywords": [
+    "Escaping from Hitler’s Germany",
+    "criminal justice in law schools",
+    "working at the United Nations",
+    "The World Crime Survey",
+    "globalization and crime",
+    "international and comparative criminal law"
+   ],
+   "portrait": "assets/portraits/gerhardowmueller.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "9a4e707d683c40881c2c9a8523404f1d767a6458c5f8bd206df5bcdddd6ef591",
+   "transcript_markdown": "transcripts/gerhardowmueller.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "gerhardowmueller#1",
+     "video_url": "https://www.youtube.com/watch?v=Lq3ywfqaDsE",
+     "caption": "With James Finckenauer (1997)",
+     "interviewers": "James Finckenauer",
+     "year": 1997,
+     "length": "0:44:27",
+     "transcript_words": 5811
+    }
+   ]
+  },
+  {
+   "slug": "gilbertgeis",
+   "name": "Gilbert Geis",
+   "type": "interview",
+   "url": "gilbertgeis/",
+   "official_url": "https://www.criminologystories.com/gilbertgeis",
+   "keywords": [
+    "white collar crime",
+    "Edwin Sutherland",
+    "the state of theory"
+   ],
+   "portrait": "assets/portraits/gilbertgeis.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "6a345ca6f89fdee95690eaff5b01ec453053d4884450c91855401bf1fb1711e5",
+   "transcript_markdown": "transcripts/gilbertgeis.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "gilbertgeis#1",
+     "video_url": "https://www.youtube.com/watch?v=MhQkCtKu4Fc",
+     "caption": "With Robert Meier (2003)",
+     "interviewers": "Robert Meier",
+     "year": 2003,
+     "length": "0:49:26",
+     "transcript_words": 8045
+    },
+    {
+     "id": "gilbertgeis#2",
+     "video_url": "https://www.youtube.com/watch?v=qiPAXVUzt34",
+     "caption": "With Robert Meier (2003)",
+     "interviewers": "Robert Meier",
+     "year": 2003,
+     "length": "0:36:10",
+     "transcript_words": 5759
+    },
+    {
+     "id": "gilbertgeis#bonus-content",
+     "type": "Bonus content",
+     "video_url": "https://www.youtube.com/watch?v=1RD8R12jSB0",
+     "caption": "Student Panel with Gilbert Geis (1996)",
+     "participants": "Student Panel",
+     "year": 1996,
+     "length": "0:44:21",
+     "transcript_words": null
+    }
+   ]
+  },
+  {
+   "slug": "greggbarak",
+   "name": "Gregg Barak",
+   "type": "interview",
+   "url": "greggbarak/",
+   "official_url": "https://www.criminologystories.com/greggbarak",
+   "keywords": [
+    "UC-Berkeley",
+    "Eastern Michgan University",
+    "American Society of Criminology",
+    "Academy of Criminal Justice Sciences",
+    "critical criminology",
+    "radical criminology",
+    "white-collar and corporate crime",
+    "Herman Schwendinger",
+    "state crime",
+    "homelessness"
+   ],
+   "portrait": "assets/portraits/greggbarak.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "a2c46cf62d86613a767a43171ac427597bb56c397ec0489450cee4e51c9a1dcb",
+   "transcript_markdown": "transcripts/greggbarak.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "greggbarak#1",
+     "video_url": "https://www.youtube.com/watch?v=V6a6f47Y2Wk",
+     "caption": "With Robert Bohm (2019)",
+     "interviewers": "Robert Bohm",
+     "year": 2019,
+     "length": "0:52:54",
+     "transcript_words": 5967
+    }
+   ]
+  },
+  {
+   "slug": "greshamsykes",
+   "name": "Gresham Sykes",
+   "type": "interview",
+   "url": "greshamsykes/",
+   "official_url": "https://www.criminologystories.com/greshamsykes",
+   "keywords": [
+    "corrections",
+    "imprisonment",
+    "techniques of neutralization",
+    "the evolution of sociology/ criminology’s science",
+    "ethnographic work for Society of Captives",
+    "the state of prisons"
+   ],
+   "portrait": "assets/portraits/greshamsykes.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c7f74cbccb7313884de5914128d1ecf910a1202b438643d86afdc6a8cda07d9d",
+   "transcript_markdown": "transcripts/greshamsykes.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "greshamsykes#1",
+     "video_url": "https://www.youtube.com/watch?v=wtfaK29W6V0",
+     "caption": "With Robert Heiner (1997)",
+     "interviewers": "Robert Heiner",
+     "year": 1997,
+     "length": "0:27:01",
+     "transcript_words": 4286
+    }
+   ]
+  },
+  {
+   "slug": "hansjurgenkerner",
+   "name": "Hans Jurgen Kerner",
+   "type": "interview",
+   "url": "hansjurgenkerner/",
+   "official_url": "https://www.criminologystories.com/hansjurgenkerner",
+   "keywords": [
+    "Germany",
+    "criminal law",
+    "comparative",
+    "transnational",
+    "criminology in Europe"
+   ],
+   "portrait": "assets/portraits/hansjurgenkerner.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "d2867d62fe65ae29ee8595ff2753b3ccb7280911c307385749a3bff0ff19f92e",
+   "transcript_markdown": "transcripts/hansjurgenkerner.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "hansjurgenkerner#1",
+     "video_url": "https://www.youtube.com/watch?v=lnubZzl2WfI",
+     "caption": "With Jay Albanese (2014)",
+     "interviewers": "Jay Albanese",
+     "year": 2014,
+     "length": "1:37:15",
+     "transcript_words": 11969
+    }
+   ]
+  },
+  {
+   "slug": "harryallen",
+   "name": "Harry Allen",
+   "type": "interview",
+   "url": "harryallen/",
+   "official_url": "https://www.criminologystories.com/harryallen",
+   "keywords": [
+    "Corrections in America",
+    "efforts to combine corrections and terrorism research",
+    "training at Vanderbilt and Ohio State (Walter Reckless)",
+    "mentoring"
+   ],
+   "portrait": "assets/portraits/harryallen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c1736e8fc4192580c994eb15d5591ed91a2b05112abb34ca6519e7d5f1608e77",
+   "transcript_markdown": "transcripts/harryallen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "harryallen#1",
+     "video_url": "https://www.youtube.com/watch?v=wX1f3YgU7gM",
+     "caption": "With Edward Latessa (1996)",
+     "interviewers": "Edward Latessa",
+     "year": 1996,
+     "length": "0:20:33",
+     "transcript_words": 3171
+    }
+   ]
+  },
+  {
+   "slug": "henrypontell",
+   "name": "Henry Pontell",
+   "type": "interview",
+   "url": "henrypontell/",
+   "official_url": "https://www.criminologystories.com/henrypontell",
+   "keywords": [
+    "SUNY-Stony Brook",
+    "deterrence theory",
+    "University California-Irvine",
+    "white collar and corporate crime",
+    "Gilbert Geis",
+    "health care fraud",
+    "John Jay College of Criminal Justice"
+   ],
+   "portrait": "assets/portraits/henrypontell.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "2b65e488c499ffe654a733d6258ee1c1e13629c85e0929d5cb3bc436a64779a5",
+   "transcript_markdown": "transcripts/henrypontell.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "henrypontell#1",
+     "video_url": "https://www.youtube.com/watch?v=00c-TksI9lk",
+     "caption": "With Adam Ghazi-Tehrani (2022)",
+     "interviewers": "Adam Ghazi-Tehrani",
+     "year": 2022,
+     "length": "2:01:35",
+     "transcript_words": 19635
+    }
+   ]
+  },
+  {
+   "slug": "howardbecker",
+   "name": "Howard Becker",
+   "type": "interview",
+   "url": "howardbecker/",
+   "official_url": "https://www.criminologystories.com/howardbecker",
+   "keywords": [
+    "Sociology of deviance",
+    "symbolic interactionism",
+    "music",
+    "piano",
+    "marijuana",
+    "University of Chicago",
+    "labeling",
+    "The Outsiders",
+    "Erving Goffman",
+    "micro versus macro approaches",
+    "qualitative research",
+    "institutional review boards (IRB)"
+   ],
+   "portrait": "assets/portraits/howardbecker.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "b96090c1e9fa7b5b3e06f3a1705371af0dc06c390c3e65478a1a4a405dd26d60",
+   "transcript_markdown": "transcripts/howardbecker.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "howardbecker#1",
+     "video_url": "https://www.youtube.com/watch?v=26-il8_lKz0",
+     "caption": "With Brendan Dooley (2015)",
+     "interviewers": "Brendan Dooley",
+     "year": 2015,
+     "length": "1:35:17",
+     "transcript_words": 12117
+    }
+   ]
+  },
+  {
+   "slug": "jackpgibbs",
+   "name": "Jack P. Gibbs",
+   "type": "interview",
+   "url": "jackpgibbs/",
+   "official_url": "https://www.criminologystories.com/jackpgibbs",
+   "keywords": [
+    "sociology of law",
+    "criminal deterrence",
+    "deviant behavior",
+    "capital punishment",
+    "social control"
+   ],
+   "portrait": "assets/portraits/jackpgibbs.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "1039b52a2e4ec57729eda5d57d4bd77d2747aa01a03aa0443e026c34305ce853",
+   "transcript_markdown": "transcripts/jackpgibbs.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jackpgibbs#1",
+     "video_url": "https://www.youtube.com/watch?v=meYHQBwyas8",
+     "caption": "With Brendan Dooley (2014)",
+     "interviewers": "Brendan Dooley",
+     "year": 2014,
+     "length": "0:53:24",
+     "transcript_words": 6966
+    }
+   ]
+  },
+  {
+   "slug": "jacksontoby",
+   "name": "Jackson Toby",
+   "type": "interview",
+   "url": "jacksontoby/",
+   "official_url": "https://www.criminologystories.com/jacksontoby",
+   "keywords": [
+    "USA",
+    "Talcott Parsons",
+    "deviance",
+    "schools and crime",
+    "youth crime"
+   ],
+   "portrait": "assets/portraits/jacksontoby.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "30b4307794523e01e7ac17bf9310975212b60f99c9056d87076136189f674936",
+   "transcript_markdown": "transcripts/jacksontoby.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jacksontoby#1",
+     "video_url": "https://www.youtube.com/watch?v=S45NGcJ6Uik",
+     "caption": "With Brendan Dooley (2013)",
+     "interviewers": "Brendan Dooley",
+     "year": 2013,
+     "length": "0:51:15",
+     "transcript_words": 5766
+    }
+   ]
+  },
+  {
+   "slug": "jamesinciardi",
+   "name": "James Inciardi",
+   "type": "interview",
+   "url": "jamesinciardi/",
+   "official_url": "https://www.criminologystories.com/jamesinciardi",
+   "keywords": [
+    "Drugs",
+    "ethnographic research",
+    "drug research"
+   ],
+   "portrait": "assets/portraits/jamesinciardi.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "bcbed39df6d9bf58a2af5a076dd8cc5d32bd74796d499ecf21327acf484e10e6",
+   "transcript_markdown": "transcripts/jamesinciardi.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jamesinciardi#1",
+     "video_url": "https://www.youtube.com/watch?v=Oiz27R5hwlk",
+     "caption": "With Frank Scarpitti (1996)",
+     "interviewers": "Frank Scarpitti",
+     "year": 1996,
+     "length": "1:16:37",
+     "transcript_words": 10607
+    }
+   ]
+  },
+  {
+   "slug": "jameslynch",
+   "name": "James Lynch",
+   "type": "interview",
+   "url": "jameslynch/",
+   "official_url": "https://www.criminologystories.com/jameslynch",
+   "keywords": [
+    "Wesleyan University",
+    "University of Chicago",
+    "American University",
+    "John Jay College of Criminal Justice",
+    "Bureau of Justice Statistics",
+    "American Society of Criminology",
+    "National Crime Survey",
+    "criminal justice data and statistics",
+    "survey design",
+    "international statistics"
+   ],
+   "portrait": "assets/portraits/jameslynch.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "1bcc5ef56910a080870dc26835f9ae174ad054b00a141ab34af81a2ce5eefe38",
+   "transcript_markdown": "transcripts/jameslynch.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jameslynch#1",
+     "video_url": "https://www.youtube.com/watch?v=U8MCE-XqGRI",
+     "caption": "With Brendan Dooley (2017)",
+     "interviewers": "Brendan Dooley",
+     "year": 2017,
+     "length": "1:39:34",
+     "transcript_words": 15953
+    }
+   ]
+  },
+  {
+   "slug": "jamesshort",
+   "name": "James Short",
+   "type": "interview",
+   "url": "jamesshort/",
+   "official_url": "https://www.criminologystories.com/jamesshort",
+   "keywords": [
+    "Gang research",
+    "self-reported delinquency research",
+    "Chicago School/neighborhoods",
+    "studying sociology at Chicago",
+    "self-reported delinquency studies",
+    "Book: Group Processes and Gang Delinquency"
+   ],
+   "portrait": "assets/portraits/jamesshort.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "dab3522a267c50821ba17611abe7da56a04c2db4f3d66fbe987ef0c8dca98734",
+   "transcript_markdown": "transcripts/jamesshort.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jamesshort#1",
+     "video_url": "https://www.youtube.com/watch?v=Y81COU9yuPc",
+     "caption": "With Geoffrey Alpert (1996)",
+     "interviewers": "Geoffrey Alpert",
+     "year": 1996,
+     "length": "0:28:09",
+     "transcript_words": 3490
+    }
+   ]
+  },
+  {
+   "slug": "janetlauritsen",
+   "name": "Janet Lauritsen",
+   "type": "interview",
+   "url": "janetlauritsen/",
+   "official_url": "https://www.criminologystories.com/janetlauritsen",
+   "keywords": [
+    "Crime victimization",
+    "University of Illinois",
+    "gender",
+    "policy-oriented research"
+   ],
+   "portrait": "assets/portraits/janetlauritsen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "71ef4d038897b34a525597fb1c46dc0983fe39e5d7600ad2b8f5c1989ef6a27e",
+   "transcript_markdown": "transcripts/janetlauritsen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "janetlauritsen#1",
+     "video_url": "https://www.youtube.com/watch?v=bZ3WutXFefg",
+     "caption": "With Brendan Dooley (2015)",
+     "interviewers": "Brendan Dooley",
+     "year": 2015,
+     "length": "1:18:03",
+     "transcript_words": 10890
+    }
+   ]
+  },
+  {
+   "slug": "janvandijk",
+   "name": "Jan Van Dijk",
+   "type": "interview",
+   "url": "janvandijk/",
+   "official_url": "https://www.criminologystories.com/janvandijk",
+   "keywords": [
+    "Netherlands",
+    "transnational crime",
+    "victimology",
+    "organized crime",
+    "United Nations"
+   ],
+   "portrait": "assets/portraits/janvandijk.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "8e87741b4a72b8461c7119156bec6e710dd16baa94828828549f958e656e9b03",
+   "transcript_markdown": "transcripts/janvandijk.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "janvandijk#1",
+     "video_url": "https://www.youtube.com/watch?v=JldMArvtMzY",
+     "caption": "With Jay Albanese (2013)",
+     "interviewers": "Jay Albanese",
+     "year": 2013,
+     "length": "0:57:09",
+     "transcript_words": 7487
+    }
+   ]
+  },
+  {
+   "slug": "jefferytwalker",
+   "name": "Jeffery T. Walker",
+   "type": "interview",
+   "url": "jefferytwalker/",
+   "official_url": "https://www.criminologystories.com/jefferytwalker",
+   "keywords": [
+    "policing and use of force",
+    "communities and crime",
+    "Supreme Court jurisprudence",
+    "mentoring",
+    "Chicago School",
+    "corrections",
+    "chaos theory",
+    "teaching statistics"
+   ],
+   "portrait": "assets/portraits/jefferytwalker.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "59dfb1ba1b082540471a93222753d173d627971a7b6d47d9579b2d8daa66ac4b",
+   "transcript_markdown": "transcripts/jefferytwalker.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jefferytwalker#1",
+     "video_url": "https://www.youtube.com/watch?v=C-7ARYgaZnQ",
+     "caption": "With Craig Hemmens (2022)",
+     "interviewers": "Craig Hemmens",
+     "year": 2022,
+     "length": "0:40:44",
+     "transcript_words": 5965
+    }
+   ]
+  },
+  {
+   "slug": "jmitchellmiller",
+   "name": "J. Mitchell Miller",
+   "type": "interview",
+   "url": "jmitchellmiller/",
+   "official_url": "https://www.criminologystories.com/jmitchellmiller",
+   "keywords": [
+    "University of North Florida",
+    "qualitative criminology",
+    "program evaluation",
+    "evidence-based practices",
+    "University of Tennessee",
+    "University of South Carolina",
+    "University of Texas at San Antonio",
+    "Holly Miller",
+    "school safety",
+    "Richard Wright",
+    "mixed methods",
+    "theoretical criminology",
+    "program fidelity"
+   ],
+   "portrait": "assets/portraits/jmitchellmiller.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "4753c004a6231bfab438a82283a243789d5eb21606683a550e94e6196e68e65b",
+   "transcript_markdown": "transcripts/jmitchellmiller.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jmitchellmiller#1",
+     "video_url": "https://www.youtube.com/watch?v=m1zlat1tvP4",
+     "caption": "With J.C. Barnes (2019)",
+     "interviewers": "J.C. Barnes",
+     "year": 2019,
+     "length": "1:37:04",
+     "transcript_words": 11759
+    }
+   ]
+  },
+  {
+   "slug": "joachimsavelsberg",
+   "name": "Joachim Savelsberg",
+   "type": "interview",
+   "url": "joachimsavelsberg/",
+   "official_url": "https://www.criminologystories.com/joachimsavelsberg",
+   "keywords": [
+    "Germany",
+    "sentencing",
+    "white collar crime",
+    "human rights",
+    "genocide",
+    "punishment",
+    "comparative criminology"
+   ],
+   "portrait": "assets/portraits/joachimsavelsberg.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "07583a1633c9a5e2a598d2e4b67af814caeb0055d9d9131256b10bffc5ed632f",
+   "transcript_markdown": "transcripts/joachimsavelsberg.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "joachimsavelsberg#1",
+     "video_url": "https://www.youtube.com/watch?v=jQRGDg7iPr4",
+     "caption": "With Ryan King (2016)",
+     "interviewers": "Ryan King",
+     "year": 2016,
+     "length": "0:42:19",
+     "transcript_words": 5888
+    }
+   ]
+  },
+  {
+   "slug": "joanmccord",
+   "name": "Joan McCord",
+   "type": "interview",
+   "url": "joanmccord/",
+   "official_url": "https://www.criminologystories.com/joanmccord",
+   "keywords": [
+    "Studying psychology at Harvard and Stanford",
+    "working with the Gluecks",
+    "early developmental work",
+    "Cambridge-Sommerville Youth Study"
+   ],
+   "portrait": "assets/portraits/joanmccord.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "ca396a1a3d2b86e0d34d85bfc437bd476c5fdf0d1912a9d7de8942375160a9b5",
+   "transcript_markdown": "transcripts/joanmccord.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "joanmccord#1",
+     "video_url": "https://www.youtube.com/watch?v=xpvRb8oueRY",
+     "caption": "With John Laub (1996)",
+     "interviewers": "John Laub",
+     "year": 1996,
+     "length": "0:18:06",
+     "transcript_words": 2801
+    }
+   ]
+  },
+  {
+   "slug": "joannebelknap",
+   "name": "Joanne Belknap",
+   "type": "interview",
+   "url": "joannebelknap/",
+   "official_url": "https://www.criminologystories.com/joannebelknap",
+   "keywords": [
+    "University of Colorado",
+    "Michigan State University",
+    "University of Cincinnati",
+    "ethnic studies",
+    "mentoring",
+    "corrections",
+    "prisons",
+    "domestic violence",
+    "childhood trauma impacts",
+    "violence against women",
+    "mental illness and jail",
+    "gender",
+    "race",
+    "intersectionality",
+    "American Society of Criminology"
+   ],
+   "portrait": "assets/portraits/joannebelknap.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "de6529d7f3b19b0fd624e78f05cbe9466134a58f57fff2c5cbf7a6c270bc8eb3",
+   "transcript_markdown": "transcripts/joannebelknap.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "joannebelknap#1",
+     "video_url": "https://www.youtube.com/watch?v=vYAH9AB6hdM",
+     "caption": "With Helen Eigenberg (2018)",
+     "interviewers": "Helen Eigenberg",
+     "year": 2018,
+     "length": "1:01:55",
+     "transcript_words": 10432
+    }
+   ]
+  },
+  {
+   "slug": "joanpetersilia",
+   "name": "Joan Petersilia",
+   "type": "interview",
+   "url": "joanpetersilia/",
+   "official_url": "https://www.criminologystories.com/joanpetersilia",
+   "keywords": [
+    "USA",
+    "Ohio State",
+    "corrections",
+    "probation and parole",
+    "applied research",
+    "RAND",
+    "influencing policy"
+   ],
+   "portrait": "assets/portraits/joanpetersilia.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "a6ba189b088cb7d1c820af11f7105c5253f452ca70817d215e576945129d6393",
+   "transcript_markdown": "transcripts/joanpetersilia.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "joanpetersilia#1",
+     "video_url": "https://www.youtube.com/watch?v=3iTTK147E1s",
+     "caption": "With Jodi Lane (2012)",
+     "interviewers": "Jodi Lane",
+     "year": 2012,
+     "length": "0:23:58",
+     "transcript_words": 3972
+    }
+   ]
+  },
+  {
+   "slug": "johnbraithwaite",
+   "name": "John Braithwaite",
+   "type": "interview",
+   "url": "johnbraithwaite/",
+   "official_url": "https://www.criminologystories.com/johnbraithwaite",
+   "keywords": [
+    "University of Queensland",
+    "Australian National University",
+    "Australian Institute of Criminology",
+    "corporate crime and business regulation",
+    "restorative justice",
+    "peacebuilding",
+    "criminology theory",
+    "macrocriminology",
+    "predatory peace",
+    "consultancies",
+    "student advisement",
+    "conversation",
+    "the role of universities",
+    "personal history influences"
+   ],
+   "portrait": "assets/portraits/johnbraithwaite.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "d7860f30cbbc09eceaa235e8617930041d12cf81c8a445969fd25ae3c0e22448",
+   "transcript_markdown": "transcripts/johnbraithwaite.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "johnbraithwaite#1",
+     "video_url": "https://www.youtube.com/watch?v=ScuhVa3XDgA",
+     "caption": "With Jay Albanese (2022)",
+     "interviewers": "Jay Albanese",
+     "year": 2022,
+     "length": "1:40:57",
+     "transcript_words": 12867
+    }
+   ]
+  },
+  {
+   "slug": "johnconley",
+   "name": "John Conley",
+   "type": "interview",
+   "url": "johnconley/",
+   "official_url": "https://www.criminologystories.com/johnconley",
+   "keywords": [
+    "Indiana University",
+    "Michigan State University",
+    "Claremont",
+    "Dayton",
+    "University of Tulsa",
+    "University of Wisconsin Milwaukee",
+    "SUNY College at Buffalo",
+    "California the University San Bernadine",
+    "history of criminal justice",
+    "Academy of Criminal Justice Sciences",
+    "Gordon Meisner",
+    "Justice Quarterly"
+   ],
+   "portrait": "assets/portraits/johnconley.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0bb87e5c1a483ce650c86d0d95dc1728a080105db990748dee82b14443b5c226",
+   "transcript_markdown": "transcripts/johnconley.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "johnconley#1",
+     "video_url": "https://www.youtube.com/watch?v=CdUIqA91oCg",
+     "caption": "With John Hepburn (2018)",
+     "interviewers": "John Hepburn",
+     "year": 2018,
+     "length": "0:49:34",
+     "transcript_words": 7556
+    }
+   ]
+  },
+  {
+   "slug": "johnhagan",
+   "name": "John Hagan",
+   "type": "interview",
+   "url": "johnhagan/",
+   "official_url": "https://www.criminologystories.com/johnhagan",
+   "keywords": [
+    "genocide",
+    "poverty and crime",
+    "international crime tribunals",
+    "politics of crime policy",
+    "power-control theory",
+    "mass incarceration"
+   ],
+   "portrait": "assets/portraits/johnhagan.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "825f875a342bdda3dc65085243c37e995577d56f798685df22f6a8e5b3c91e0b",
+   "transcript_markdown": "transcripts/johnhagan.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "johnhagan#1",
+     "video_url": "https://www.youtube.com/watch?v=gLYDSuHOM7o",
+     "caption": "With Brendan Dooley (2015)",
+     "interviewers": "Brendan Dooley",
+     "year": 2015,
+     "length": "1:12:49",
+     "transcript_words": 10129
+    }
+   ]
+  },
+  {
+   "slug": "johnlaub",
+   "name": "John Laub",
+   "type": "interview",
+   "url": "johnlaub/",
+   "official_url": "https://www.criminologystories.com/johnlaub",
+   "keywords": [
+    "University at Albany",
+    "Oral History",
+    "empirical approaches",
+    "Gluecks' delinquency cohort data",
+    "life course criminology",
+    "National Institute of Justice"
+   ],
+   "portrait": "assets/portraits/johnlaub.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "74f9092c4e31f1e5386bf79398f839ac0dad1393623f591b2f3c61fb1ce5ef01",
+   "transcript_markdown": "transcripts/johnlaub.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "johnlaub#1",
+     "video_url": "https://www.youtube.com/watch?v=LQAb7OvxxR8",
+     "caption": "With Brendan Dooley (2015)",
+     "interviewers": "Brendan Dooley",
+     "year": 2015,
+     "length": "1:08:33",
+     "transcript_words": 10494
+    }
+   ]
+  },
+  {
+   "slug": "jonathansimon",
+   "name": "Jonathan Simon",
+   "type": "interview",
+   "url": "jonathansimon/",
+   "official_url": "https://www.criminologystories.com/jonathansimon",
+   "keywords": [
+    "New penology",
+    "actuarial justice",
+    "criminal justice",
+    "preventive detention",
+    "prediction",
+    "risk assessment",
+    "punishment",
+    "American Society of Criminology"
+   ],
+   "portrait": "assets/portraits/jonathansimon.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "03509a5a69a4649a6a7c158dbaf552dc278c07edf0caf6c24dad3c01e361b981",
+   "transcript_markdown": "transcripts/jonathansimon.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "jonathansimon#1",
+     "video_url": "https://www.youtube.com/watch?v=XprWylT4tPE",
+     "caption": "With Malcolm Feeley, Diego Zysman Quiros and Mariano Sicardi (2018)",
+     "interviewers": "Malcolm Feeley; Diego Zysman Quiros; Mariano Sicardi",
+     "year": 2018,
+     "length": "1:13:19",
+     "transcript_words": 10431
+    }
+   ]
+  },
+  {
+   "slug": "juliusdebro",
+   "name": "Julius Debro",
+   "type": "interview",
+   "url": "juliusdebro/",
+   "official_url": "https://www.criminologystories.com/juliusdebro",
+   "keywords": [
+    "University of California Berkeley",
+    "University of Maryland",
+    "Atlanta University",
+    "Joint Commission on Criminology and Criminal Justice",
+    "corrections",
+    "ex-offenders",
+    "African Americans and criminal justice"
+   ],
+   "portrait": "assets/portraits/juliusdebro.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0b6953b395dd1bc997f285f5f64fc9eb7b39f26de99e64809ba38d16e710f862",
+   "transcript_markdown": "transcripts/juliusdebro.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "juliusdebro#1",
+     "video_url": "https://www.youtube.com/watch?v=gexGy9s9mEc",
+     "caption": "With John Hepburn (2016)",
+     "interviewers": "John Hepburn",
+     "year": 2016,
+     "length": "1:02:08",
+     "transcript_words": 9053
+    }
+   ]
+  },
+  {
+   "slug": "karenheimer",
+   "name": "Karen Heimer",
+   "type": "interview",
+   "url": "karenheimer/",
+   "official_url": "https://www.criminologystories.com/karenheimer",
+   "keywords": [
+    "USA",
+    "gender and violence",
+    "criminal punishment",
+    "criminology",
+    "race and imprisonment"
+   ],
+   "portrait": "assets/portraits/karenheimer.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "7144df2106d120d440fdc3a9750227568ea9fbbe23229cb8c4a60f5a444a48e4",
+   "transcript_markdown": "transcripts/karenheimer.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "karenheimer#1",
+     "video_url": "https://www.youtube.com/watch?v=4uZsNFnBHQI",
+     "caption": "With Stacy De Coster (2014)",
+     "interviewers": "Stacy De Coster",
+     "year": 2014,
+     "length": "0:34:42",
+     "transcript_words": 4452
+    }
+   ]
+  },
+  {
+   "slug": "larryhoover",
+   "name": "Larry Hoover",
+   "type": "interview",
+   "url": "larryhoover/",
+   "official_url": "https://www.criminologystories.com/larryhoover",
+   "keywords": [
+    "Michigan State University",
+    "Sam Houston State University",
+    "Academy of Criminal Justice Sciences",
+    "Police Crime Control Strategies",
+    "Law Enforcement Management Institute of Texas",
+    "Improving Police Response to Mental Illness",
+    "Higher Education in criminal justice",
+    "Criminal Research Information Management Evaluation System"
+   ],
+   "portrait": "assets/portraits/larryhoover.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "ce72b202edd3546c02b6eb40cbffca8d28fefb72965c9b7a7d664a27ff659310",
+   "transcript_markdown": "transcripts/larryhoover.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "larryhoover#1",
+     "video_url": "https://www.youtube.com/watch?v=MwZHT51IE_U",
+     "caption": "With William Wells (2018)",
+     "interviewers": "William Wells",
+     "year": 2018,
+     "length": "0:57:19",
+     "transcript_words": 6578
+    }
+   ]
+  },
+  {
+   "slug": "lawrencewsherman",
+   "name": "Lawrence W. Sherman",
+   "type": "interview",
+   "url": "lawrencewsherman/",
+   "official_url": "https://www.criminologystories.com/lawrencewsherman",
+   "keywords": [
+    "University of Pennsylvania",
+    "University of Cambridge",
+    "University of Maryland",
+    "American Society of Criminology",
+    "police response to domestic violence",
+    "evidence-based policing",
+    "Yale University",
+    "police corruption",
+    "Kansas city patrol experiment",
+    "hot spots policing",
+    "experimental criminology",
+    "Robert Peel",
+    "August Vollmer",
+    "Jerry Lee",
+    "Stockholm Prize",
+    "police education",
+    "police executive education",
+    "crime harm index"
+   ],
+   "portrait": "assets/portraits/lawrencewsherman.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "60e01021826677f41463f372aeb3dcc8f595cfda0bb9837c4e7565c22b128920",
+   "transcript_markdown": "transcripts/lawrencewsherman.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "lawrencewsherman#1",
+     "video_url": "https://www.youtube.com/watch?v=8oOc0qpwvQ0",
+     "caption": "With John MacDonald (2017)",
+     "interviewers": "John MacDonald",
+     "year": 2017,
+     "length": "1:59:50",
+     "transcript_words": 17557
+    }
+   ]
+  },
+  {
+   "slug": "leonradzinowicz",
+   "name": "Leon Radzinowicz",
+   "type": "interview",
+   "url": "leonradzinowicz/",
+   "official_url": "https://www.criminologystories.com/leonradzinowicz",
+   "keywords": [
+    "England",
+    "Poland",
+    "criminology",
+    "criminal law",
+    "capital punishment",
+    "policy"
+   ],
+   "portrait": "assets/portraits/leonradzinowicz.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "e7a8299d95a5ac456033cce00cedd63680c28a13ced6308a5d4a18297be3cf16",
+   "transcript_markdown": "transcripts/leonradzinowicz.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "leonradzinowicz#1",
+     "video_url": "https://www.youtube.com/watch?v=4vfhU6oK7cw",
+     "caption": "With Marvin Wolfgang (1997)",
+     "interviewers": "Marvin Wolfgang",
+     "year": 1997,
+     "length": "0:46:10",
+     "transcript_words": 6998
+    },
+    {
+     "id": "leonradzinowicz#bonus-content",
+     "type": "Bonus content",
+     "video_url": "https://assets.pubpub.org/dw6z5wde/Radzinowicz_1985(MastersInCriminology)-51764966905330.mp4",
+     "caption": "With Robert Mutchnick and Paul McCauley (1985)",
+     "participants": "Robert Mutchnick; Paul McCauley",
+     "year": 1985,
+     "length": "1:10:41",
+     "transcript_words": null
+    }
+   ]
+  },
+  {
+   "slug": "lorrainemazerolle",
+   "name": "Lorraine Mazerolle",
+   "type": "interview",
+   "url": "lorrainemazerolle/",
+   "official_url": "https://www.criminologystories.com/lorrainemazerolle",
+   "keywords": [
+    "University of Queensland",
+    "American Society of Criminology",
+    "Rutgers University",
+    "Ron Clarke",
+    "policing",
+    "drug markets",
+    "civil remedies",
+    "third party policing",
+    "Freda Adler",
+    "Frank Cullen",
+    "mentoring",
+    "international criminology"
+   ],
+   "portrait": "assets/portraits/lorrainemazerolle.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "a6e00c53070d06d287d9c5dbe97027b2b99fae698837cd7a5e0acff86e5922fc",
+   "transcript_markdown": "transcripts/lorrainemazerolle.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "lorrainemazerolle#1",
+     "video_url": "https://www.youtube.com/watch?v=o5m2rv7ZsWY",
+     "caption": "With David Weisburd (2018)",
+     "interviewers": "David Weisburd",
+     "year": 2018,
+     "length": "1:07:41",
+     "transcript_words": 8730
+    }
+   ]
+  },
+  {
+   "slug": "malcolmfeeley",
+   "name": "Malcolm Feeley",
+   "type": "interview",
+   "url": "malcolmfeeley/",
+   "official_url": "https://www.criminologystories.com/malcolmfeeley",
+   "keywords": [
+    "New penology",
+    "actuarial justice",
+    "criminal justice",
+    "preventive detention",
+    "prediction",
+    "risk assessment",
+    "punishment",
+    "American Society of Criminology"
+   ],
+   "portrait": "assets/portraits/malcolmfeeley.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "7ffbd820cf4ab0c3969d2ae239157afb4d4d33dd7cdbb1483951d3c0b768a520",
+   "transcript_markdown": "transcripts/malcolmfeeley.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "malcolmfeeley#1",
+     "video_url": "https://www.youtube.com/watch?v=XprWylT4tPE",
+     "caption": "With Jonathan Simon, Diego Zysman Quiros and Mariano Sicardi (2018)",
+     "interviewers": "Jonathan Simon; Diego Zysman Quiros; Mariano Sicardi",
+     "year": 2018,
+     "length": "1:13:19",
+     "transcript_words": 10431
+    }
+   ]
+  },
+  {
+   "slug": "malcolmwklein",
+   "name": "Malcolm W. Klein",
+   "type": "interview",
+   "url": "malcolmwklein/",
+   "official_url": "https://www.criminologystories.com/malcolmwklein",
+   "keywords": [
+    "University of Southern California",
+    "Reid College",
+    "street gangs",
+    "delinquency",
+    "diversion programs",
+    "self-reported delinquency",
+    "police response to gangs",
+    "labelling theory",
+    "funding cycles",
+    "public policy and gangs",
+    "Eurogang Project"
+   ],
+   "portrait": "assets/portraits/malcolmwklein.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "5bf907335f9e57a140e73f289ad8033e578fff3b2f16b978e83e2df0f00efa89",
+   "transcript_markdown": "transcripts/malcolmwklein.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "malcolmwklein#1",
+     "video_url": "https://www.youtube.com/watch?v=uyE_bhOGJug",
+     "caption": "With Cheryl Maxson (2017)",
+     "interviewers": "Cheryl Maxson",
+     "year": 2017,
+     "length": "1:48:15",
+     "transcript_words": 15460
+    }
+   ]
+  },
+  {
+   "slug": "marcusfelson",
+   "name": "Marcus Felson",
+   "type": "interview",
+   "url": "marcusfelson/",
+   "official_url": "https://www.criminologystories.com/marcusfelson",
+   "keywords": [
+    "USA",
+    "criminology",
+    "routine activities theory",
+    "situational crime prevention"
+   ],
+   "portrait": "assets/portraits/marcusfelson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0500c66ab05cba388e517227260504b11167bea9e9892d492589bfb396bb8293",
+   "transcript_markdown": "transcripts/marcusfelson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "marcusfelson#1",
+     "video_url": "https://www.youtube.com/watch?v=96QeOVGlttI",
+     "caption": "With Brendan Dooley (2014)",
+     "interviewers": "Brendan Dooley",
+     "year": 2014,
+     "length": "1:04:08",
+     "transcript_words": 8867
+    }
+   ]
+  },
+  {
+   "slug": "margaretazahn",
+   "name": "Margaret A. Zahn",
+   "type": "interview",
+   "url": "margaretazahn/",
+   "official_url": "https://www.criminologystories.com/margaretazahn",
+   "keywords": [
+    "USA",
+    "Ohio State",
+    "violence",
+    "homicide",
+    "gender and delinquency",
+    "terrorism",
+    "policy"
+   ],
+   "portrait": "assets/portraits/margaretazahn.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0e7d23141f5982a792f18a3333e1bf93bb4e530ea29d852510fdbe4704d30801",
+   "transcript_markdown": "transcripts/margaretazahn.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "margaretazahn#1",
+     "video_url": "https://www.youtube.com/watch?v=Fxthyb_dV1A",
+     "caption": "With Brendan Dooley (2012)",
+     "interviewers": "Brendan Dooley",
+     "year": 2012,
+     "length": "0:55:14",
+     "transcript_words": 7155
+    }
+   ]
+  },
+  {
+   "slug": "margaretshaw",
+   "name": "Margaret Shaw",
+   "type": "interview",
+   "url": "margaretshaw/",
+   "official_url": "https://www.criminologystories.com/margaretshaw",
+   "keywords": [
+    "Canada",
+    "UK Home Office",
+    "policy research",
+    "comparative work",
+    "International Centre for the Prevention of Crime",
+    "community safety",
+    "international approaches",
+    "good practices",
+    "grey literature",
+    "gender"
+   ],
+   "portrait": "assets/portraits/margaretshaw.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "557dbb2be6251e358881a85d3ade905d3c72743cf6348ef98b2a9b9d5506636f",
+   "transcript_markdown": "transcripts/margaretshaw.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "margaretshaw#1",
+     "video_url": "https://www.youtube.com/watch?v=xF6yR6wis24",
+     "caption": "With Rosemary Barberet (2015)",
+     "interviewers": "Rosemary Barberet",
+     "year": 2015,
+     "length": "0:42:58",
+     "transcript_words": 5663
+    }
+   ]
+  },
+  {
+   "slug": "marjoriezatz",
+   "name": "Marjorie Zatz",
+   "type": "interview",
+   "url": "marjoriezatz/",
+   "official_url": "https://www.criminologystories.com/marjoriezatz",
+   "keywords": [
+    "Indiana University",
+    "Arizona State University",
+    "University of California Merced",
+    "immigration policy",
+    "crime and victimization",
+    "race",
+    "gender",
+    "and juvenile and criminal court processing and sanctioning",
+    "Chicano gangs",
+    "Latin American legal systems",
+    "mentoring",
+    "administration",
+    "Racial Democracy Crime and Justice Network"
+   ],
+   "portrait": "assets/portraits/marjoriezatz.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "c3be57133240d4420c164499414e4801af002f8085c003fb2fda702a0e7e5caf",
+   "transcript_markdown": "transcripts/marjoriezatz.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "marjoriezatz#1",
+     "video_url": "https://www.youtube.com/watch?v=YGWH5ddvxv4",
+     "caption": "With Nancy Rodriguez (2019)",
+     "interviewers": "Nancy Rodriguez",
+     "year": 2019,
+     "length": "1:01:27",
+     "transcript_words": 7793
+    }
+   ]
+  },
+  {
+   "slug": "marshallclinard",
+   "name": "Marshall Clinard",
+   "type": "interview",
+   "url": "marshallclinard/",
+   "official_url": "https://www.criminologystories.com/marshallclinard",
+   "keywords": [
+    "Training at Stanford and the University of Chicago",
+    "white collar crime",
+    "international work"
+   ],
+   "portrait": "assets/portraits/marshallclinard.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "d5707c05f364cdbe4cce0396067bfe25178972d8ade18237be0856a2f87b2d6f",
+   "transcript_markdown": "transcripts/marshallclinard.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "marshallclinard#1",
+     "video_url": "https://www.youtube.com/watch?v=wJmJ1225NCg",
+     "caption": "With Paul Friday (1996)",
+     "interviewers": "Paul Friday",
+     "year": 1996,
+     "length": "0:30:28",
+     "transcript_words": 4522
+    },
+    {
+     "id": "marshallclinard#2",
+     "video_url": "https://www.youtube.com/watch?v=PDmXXpZpL4Y",
+     "caption": "With Gilbert Geis and Richard Quinney (1996)",
+     "interviewers": "Gilbert Geis; Richard Quinney",
+     "year": 1996,
+     "length": "0:40:43",
+     "transcript_words": 6233
+    }
+   ]
+  },
+  {
+   "slug": "martin-schwartz",
+   "name": "Martin Schwartz",
+   "type": "interview",
+   "url": "martin-schwartz/",
+   "official_url": "https://www.criminologystories.com/martin-schwartz",
+   "keywords": [
+    "SUNY Albany",
+    "Richard Myren",
+    "University of Kentucky",
+    "University of Cincinnati",
+    "Walter DeKeseredy",
+    "violence against women",
+    "male peer support",
+    "sex assault on campus",
+    "rural criminology",
+    "corrections",
+    "polyvictimization"
+   ],
+   "portrait": "assets/portraits/martin-schwartz.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "f449886eefeb57e12d8c090d17219798f98d6e06b2cb6f764fa7c07c30379898",
+   "transcript_markdown": "transcripts/martin-schwartz.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "martin-schwartz#1",
+     "video_url": "https://www.youtube.com/watch?v=xbuMbJMN2RM",
+     "caption": "With Carol Gregory (2019)",
+     "interviewers": "Carol Gregory",
+     "year": 2019,
+     "length": "1:21:02",
+     "transcript_words": 11160
+    }
+   ]
+  },
+  {
+   "slug": "martinkillias",
+   "name": "Martin Killias",
+   "type": "interview",
+   "url": "martinkillias/",
+   "official_url": "https://www.criminologystories.com/martinkillias",
+   "keywords": [
+    "Switzerland",
+    "international victimization research",
+    "SUNY-Albany",
+    "victim studies",
+    "mentoring"
+   ],
+   "portrait": "assets/portraits/martinkillias.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "e57195fa4286480b775ee6bf860084493054201709cb6750b6313958adb73b55",
+   "transcript_markdown": "transcripts/martinkillias.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "martinkillias#1",
+     "video_url": "https://www.youtube.com/watch?v=ibec8tbcIV0",
+     "caption": "With Alexis Abramowitz and André Kuhn (1996)",
+     "interviewers": "Alexis Abramowitz; André Kuhn",
+     "year": 1996,
+     "length": "0:56:21",
+     "transcript_words": 6796
+    }
+   ]
+  },
+  {
+   "slug": "marvinkrohn",
+   "name": "Marvin Krohn",
+   "type": "interview",
+   "url": "marvinkrohn/",
+   "official_url": "https://www.criminologystories.com/marvinkrohn",
+   "keywords": [
+    "University of Florida",
+    "Life course criminology",
+    "Interactional theory",
+    "Criminological theory",
+    "Rochester Youth Development Study",
+    "Gangs",
+    "Social networks and crime",
+    "Self-report method",
+    "American Society of Criminology."
+   ],
+   "portrait": "assets/portraits/marvinkrohn.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c55a38fc190c07b274ba2d698f63f252ef8fdb47689a5b42546b084c3aaae3ca",
+   "transcript_markdown": "transcripts/marvinkrohn.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "marvinkrohn#1",
+     "video_url": "https://www.youtube.com/watch?v=ARr7ck2ugNw",
+     "caption": "With Jeff Ward (2018)",
+     "interviewers": "Jeff Ward",
+     "year": 2018,
+     "length": "0:42:48",
+     "transcript_words": 5017
+    }
+   ]
+  },
+  {
+   "slug": "marvinwolfgang",
+   "name": "Marvin Wolfgang",
+   "type": "interview",
+   "url": "marvinwolfgang/",
+   "official_url": "https://www.criminologystories.com/marvinwolfgang",
+   "keywords": [
+    "criminology",
+    "patterns of criminal homicide",
+    "subculture of violence",
+    "delinquency in a birth cohort",
+    "research in China",
+    "mentoring"
+   ],
+   "portrait": "assets/portraits/marvinwolfgang.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "e5f03092cc8aaac1844a157a311899fc4bdec9d7d54155e3b6b73b14df112ec1",
+   "transcript_markdown": "transcripts/marvinwolfgang.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "marvinwolfgang#1",
+     "video_url": "https://www.youtube.com/watch?v=JHsj4J87ees",
+     "caption": "With Freda Adler (1997)",
+     "interviewers": "Freda Adler",
+     "year": 1997,
+     "length": "0:51:27",
+     "transcript_words": 6402
+    }
+   ]
+  },
+  {
+   "slug": "marystohr",
+   "name": "Mary Stohr",
+   "type": "interview",
+   "url": "marystohr/",
+   "official_url": "https://www.criminologystories.com/marystohr",
+   "keywords": [
+    "Washington State University",
+    "marijuana legalization",
+    "justice dispensation",
+    "correctional personnel research",
+    "LGBTQIA+ correctional clientele"
+   ],
+   "portrait": "assets/portraits/marystohr.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "76f13abf85b15c50163e0cb3a46f6614e8a94573a025b35bed9c8e4e7eb6b51a",
+   "transcript_markdown": "transcripts/marystohr.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "marystohr#1",
+     "video_url": "https://www.youtube.com/watch?v=TDmEU9G9_O4",
+     "caption": "With Craig Hemmens (2022)",
+     "interviewers": "Craig Hemmens",
+     "year": 2022,
+     "length": "0:29:32",
+     "transcript_words": 4072
+    }
+   ]
+  },
+  {
+   "slug": "matthewdelisi",
+   "name": "Matthew DeLisi",
+   "type": "interview",
+   "url": "matthewdelisi/",
+   "official_url": "https://www.criminologystories.com/matthewdelisi",
+   "keywords": [
+    "Iowa State University",
+    "Academy of Criminal Justice Sciences",
+    "Journal of Criminal Justice",
+    "Psychopathy and crime",
+    "career criminals",
+    "biosocial criminology",
+    "violent behavior",
+    "life-course criminology"
+   ],
+   "portrait": "assets/portraits/matthewdelisi.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "bae0d0b1f10e07a89f9f2f3a7a4d43fa14df59a48b71deb56151a45882391481",
+   "transcript_markdown": "transcripts/matthewdelisi.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "matthewdelisi#1",
+     "video_url": "https://www.youtube.com/watch?v=p24dfFET88Y",
+     "caption": "With Brendan Dooley (2018)",
+     "interviewers": "Brendan Dooley",
+     "year": 2018,
+     "length": "1:28:59",
+     "transcript_words": 13004
+    }
+   ]
+  },
+  {
+   "slug": "mattijoutsen",
+   "name": "Matti Joutsen",
+   "type": "interview",
+   "url": "mattijoutsen/",
+   "official_url": "https://www.criminologystories.com/mattijoutsen",
+   "keywords": [
+    "Finland",
+    "HEUNI (European Institute for Crime Prevention and Control)",
+    "Finnish Ministry of Justice",
+    "research for practice",
+    "United Nations",
+    "UN Convention on Transnational Organized Crime",
+    "corruption",
+    "European Union",
+    "money laundering",
+    "victimology"
+   ],
+   "portrait": "assets/portraits/mattijoutsen.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "aa031af346be266453bcafccf6c60cb087cae8ce2705ec6c8ada1fa0379dc0fa",
+   "transcript_markdown": "transcripts/mattijoutsen.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "mattijoutsen#1",
+     "video_url": "https://www.youtube.com/watch?v=htcHcQX4WQk",
+     "caption": "With Rosemary Barberet (2015)",
+     "interviewers": "Rosemary Barberet",
+     "year": 2015,
+     "length": "0:46:01",
+     "transcript_words": 6310
+    }
+   ]
+  },
+  {
+   "slug": "medachesneylind",
+   "name": "Meda Chesney-Lind",
+   "type": "interview",
+   "url": "medachesneylind/",
+   "official_url": "https://www.criminologystories.com/medachesneylind",
+   "keywords": [
+    "USA",
+    "girls and delinquency",
+    "juvenile justice system",
+    "labelling",
+    "aggression",
+    "feminist scholars"
+   ],
+   "portrait": "assets/portraits/medachesneylind.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "cdfbb0174cc250b3f516b3daaf1b987582d6a31606e20b90d96edefe59561d7d",
+   "transcript_markdown": "transcripts/medachesneylind.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "medachesneylind#1",
+     "video_url": "https://www.youtube.com/watch?v=jI3zNleyr3I",
+     "caption": "With Merry Morash (2014)",
+     "interviewers": "Merry Morash",
+     "year": 2014,
+     "length": "0:35:20",
+     "transcript_words": 5579
+    },
+    {
+     "id": "medachesneylind#bonus-content",
+     "type": "Bonus content",
+     "video_url": "https://www.youtube.com/watch?v=Elpo7l44zRo",
+     "caption": "Student Panel with Meda Chesney-Lind (2013)",
+     "participants": "Student Panel",
+     "year": 2013,
+     "length": "0:28:30",
+     "transcript_words": null
+    }
+   ]
+  },
+  {
+   "slug": "merrymorash",
+   "name": "Merry Morash",
+   "type": "interview",
+   "url": "merrymorash/",
+   "official_url": "https://www.criminologystories.com/merrymorash",
+   "keywords": [
+    "gender and crime",
+    "battered women",
+    "juvenile justice",
+    "women in the criminal justice system"
+   ],
+   "portrait": "assets/portraits/merrymorash.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "eb7d4917a50d113c10e34c4f3418abd0a0363599e5aa6e60b332bdaecfb5da6c",
+   "transcript_markdown": "transcripts/merrymorash.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "merrymorash#1",
+     "video_url": "https://www.youtube.com/watch?v=Z-nv6h-yUzE",
+     "caption": "With Marva Goodson-Miller (2021)",
+     "interviewers": "Marva Goodson-Miller",
+     "year": 2021,
+     "length": "0:35:21",
+     "transcript_words": 4304
+    }
+   ]
+  },
+  {
+   "slug": "michaelgottfredson",
+   "name": "Michael Gottfredson",
+   "type": "interview",
+   "url": "michaelgottfredson/",
+   "official_url": "https://www.criminologystories.com/michaelgottfredson",
+   "keywords": [
+    "SUNY-Albany",
+    "decision making in criminal justice",
+    "victimization",
+    "the general theory of crime (self-control)"
+   ],
+   "portrait": "assets/portraits/michaelgottfredson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c34a680d7934fac83022a01cad3ea6a4c3f210d6a378d608e9d2315224ec9076",
+   "transcript_markdown": "transcripts/michaelgottfredson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "michaelgottfredson#1",
+     "video_url": "https://www.youtube.com/watch?v=VmA-31uVeuk",
+     "caption": "With Brendan Dooley (2011)",
+     "interviewers": "Brendan Dooley",
+     "year": 2011,
+     "length": "0:43:34",
+     "transcript_words": 5737
+    }
+   ]
+  },
+  {
+   "slug": "michaellbenson",
+   "name": "Michael L. Benson",
+   "type": "interview",
+   "url": "michaellbenson/",
+   "official_url": "https://www.criminologystories.com/michaellbenson",
+   "keywords": [
+    "Western Michigan University",
+    "intimate partner violence",
+    "University of Tennessee",
+    "life-course criminology",
+    "white collar and corporate crime",
+    "\"Denying the Guilty Mind\"",
+    "White Collar Crime: An Opportunity Perspective",
+    "University of Cincinnati"
+   ],
+   "portrait": "assets/portraits/michaellbenson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "911332b440c74345df9a7b7eaa45f751cff8af26419ae9763dad1d1184020f17",
+   "transcript_markdown": "transcripts/michaellbenson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "michaellbenson#1",
+     "video_url": "https://www.youtube.com/watch?v=3q1zFQFVaYw",
+     "caption": "With Sally Simpson (2022)",
+     "interviewers": "Sally Simpson",
+     "year": 2022,
+     "length": "1:11:54",
+     "transcript_words": 9821
+    }
+   ]
+  },
+  {
+   "slug": "mikloslevay",
+   "name": "Miklos Levay",
+   "type": "interview",
+   "url": "mikloslevay/",
+   "official_url": "https://www.criminologystories.com/mikloslevay",
+   "keywords": [
+    "Hungary",
+    "criminology",
+    "criminal law",
+    "USA",
+    "criminology in Europe"
+   ],
+   "portrait": "assets/portraits/mikloslevay.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "bb09f495522b47db2c68dacea6d96d4a7df178e0404b4297577d8ab3f9a49776",
+   "transcript_markdown": "transcripts/mikloslevay.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "mikloslevay#1",
+     "video_url": "https://www.youtube.com/watch?v=FpvuF36KPoc",
+     "caption": "With Eva Inzelt (2013)",
+     "interviewers": "Eva Inzelt",
+     "year": 2013,
+     "length": "0:50:07",
+     "transcript_words": 4403
+    }
+   ]
+  },
+  {
+   "slug": "nealshover",
+   "name": "Neal Shover",
+   "type": "interview",
+   "url": "nealshover/",
+   "official_url": "https://www.criminologystories.com/nealshover",
+   "keywords": [
+    "qualitative research",
+    "white collar crime",
+    "active offender research",
+    "prison sociologist",
+    "Great Pretenders",
+    "class and crime"
+   ],
+   "portrait": "assets/portraits/nealshover.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "2de9aa3e750d0b5124aa0ff7f8abe14ccf6c725d1ed5c51ce226c37fdb556ff0",
+   "transcript_markdown": "transcripts/nealshover.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "nealshover#1",
+     "video_url": "https://www.youtube.com/watch?v=DEJj5QcnflE",
+     "caption": "With Heith Copes (2011)",
+     "interviewers": "Heith Copes",
+     "year": 2011,
+     "length": "0:53:49",
+     "transcript_words": 7938
+    }
+   ]
+  },
+  {
+   "slug": "nicolehahnrafter",
+   "name": "Nicole Hahn Rafter",
+   "type": "interview",
+   "url": "nicolehahnrafter/",
+   "official_url": "https://www.criminologystories.com/nicolehahnrafter",
+   "keywords": [
+    "USA",
+    "social constructionism",
+    "biology and crime",
+    "crime in film",
+    "women and crime",
+    "genocide"
+   ],
+   "portrait": "assets/portraits/nicolehahnrafter.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "26badc5cdc2f6d359fd701fd381e6a9e821e7eaee9544f149a103a9a6d43c525",
+   "transcript_markdown": "transcripts/nicolehahnrafter.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "nicolehahnrafter#1",
+     "video_url": "https://www.youtube.com/watch?v=lIAFrZaGza4",
+     "caption": "With Chester Britt (2014)",
+     "interviewers": "Chester Britt",
+     "year": 2014,
+     "length": "1:04:02",
+     "transcript_words": 7442
+    }
+   ]
+  },
+  {
+   "slug": "normcarlson",
+   "name": "Norm Carlson",
+   "type": "interview",
+   "url": "normcarlson/",
+   "official_url": "https://www.criminologystories.com/normcarlson",
+   "keywords": [
+    "Creation of National Institute of Corrections",
+    "the Federal Bureau of Prisons",
+    "correctional administration",
+    "handling high profile inmates",
+    "changes in corrections and its future"
+   ],
+   "portrait": "assets/portraits/normcarlson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "18c755f108feb1b313dfae6f6453b24fb39b09983a0f0336335b5ea5cada299c",
+   "transcript_markdown": "transcripts/normcarlson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "normcarlson#1",
+     "video_url": "https://www.youtube.com/watch?v=QlA0dZbWFdM",
+     "caption": "With Tony Travisano (1996)",
+     "interviewers": "Tony Travisano",
+     "year": 1996,
+     "length": "0:32:40",
+     "transcript_words": 5665
+    }
+   ]
+  },
+  {
+   "slug": "norvalmorris",
+   "name": "Norval Morris",
+   "type": "interview",
+   "url": "norvalmorris/",
+   "official_url": "https://www.criminologystories.com/norvalmorris",
+   "keywords": [
+    "Sentencing policy",
+    "death penalty in Sri Lanka",
+    "studying under Hermann Mannheim",
+    "Book: The Honest Politician’s Guide to Crime Control",
+    "prison programming",
+    "the insanity defense"
+   ],
+   "portrait": "assets/portraits/norvalmorris.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "dbf23bd1bd360b9f36dd0e1a645465bd5e927c27bc678381a2c97dcf6fd35c16",
+   "transcript_markdown": "transcripts/norvalmorris.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "norvalmorris#1",
+     "video_url": "https://www.youtube.com/watch?v=l1OHSX5A6bw",
+     "caption": "With Michael Tonry (1996)",
+     "interviewers": "Michael Tonry",
+     "year": 1996,
+     "length": "0:37:27",
+     "transcript_words": 5488
+    }
+   ]
+  },
+  {
+   "slug": "peggygiordano",
+   "name": "Peggy Giordano",
+   "type": "interview",
+   "url": "peggygiordano/",
+   "official_url": "https://www.criminologystories.com/peggygiordano",
+   "keywords": [
+    "USA",
+    "causes of delinquency",
+    "female offending",
+    "theories of crime",
+    "domestic violence"
+   ],
+   "portrait": "assets/portraits/peggygiordano.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "ca091cf0b7eb53f4ebfe438724b8c9ba8596b2ad5880489e1f39c076ca0e4082",
+   "transcript_markdown": "transcripts/peggygiordano.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "peggygiordano#1",
+     "video_url": "https://www.youtube.com/watch?v=uhhCh834G8U",
+     "caption": "With Jennifer Copp (2014)",
+     "interviewers": "Jennifer Copp",
+     "year": 2014,
+     "length": "1:26:03",
+     "transcript_words": 12351
+    }
+   ]
+  },
+  {
+   "slug": "peterbenekos",
+   "name": "Peter Benekos",
+   "type": "interview",
+   "url": "peterbenekos/",
+   "official_url": "https://www.criminologystories.com/peterbenekos",
+   "keywords": [
+    "Mercyhurst University",
+    "Academy of Criminal Justice Sciences",
+    "Corrections",
+    "Juvenile Justice",
+    "Rehabilitation",
+    "Criminal Justice Policy",
+    "Media",
+    "Northeastern Association of Criminal Justice Sciences"
+   ],
+   "portrait": "assets/portraits/peterbenekos.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "dd79f03126595a76ad6f4fe8f9983126010c68147c4cdff0e0f6f223c579667d",
+   "transcript_markdown": "transcripts/peterbenekos.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "peterbenekos#1",
+     "video_url": "https://www.youtube.com/watch?v=rOgBo483vKU",
+     "caption": "With Alida Merlo (2023)",
+     "interviewers": "Alida Merlo",
+     "year": 2023,
+     "length": "1:51:38",
+     "transcript_words": 18117
+    }
+   ]
+  },
+  {
+   "slug": "peterreuter",
+   "name": "Peter Reuter",
+   "type": "interview",
+   "url": "peterreuter/",
+   "official_url": "https://www.criminologystories.com/peterreuter",
+   "keywords": [
+    "Economics of Crime",
+    "Australia",
+    "Yale University",
+    "RAND Corporation",
+    "organized crime",
+    "drug markets",
+    "money laundering",
+    "University of Maryland",
+    "Stockholm Prize"
+   ],
+   "portrait": "assets/portraits/peterreuter.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "2f26a601885b96505948d2a683bc48f9e9760ff013f7db822f9e48e489c3bad7",
+   "transcript_markdown": "transcripts/peterreuter.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "peterreuter#1",
+     "video_url": "https://www.youtube.com/watch?v=xYvsGbExh2E",
+     "caption": "With Shawn Bushway (2019)",
+     "interviewers": "Shawn Bushway",
+     "year": 2019,
+     "length": "1:17:09",
+     "transcript_words": 9793
+    }
+   ]
+  },
+  {
+   "slug": "philipjcook",
+   "name": "Philip J. Cook",
+   "type": "interview",
+   "url": "philipjcook/",
+   "official_url": "https://www.criminologystories.com/philipjcook",
+   "keywords": [
+    "University of Michigan",
+    "University California at Berkeley",
+    "Duke University",
+    "economics",
+    "employment & crime",
+    "firearms and crime",
+    "deterrence",
+    "income inequality",
+    "alcohol use",
+    "tobacco use and regulation",
+    "lotteries",
+    "gun control"
+   ],
+   "portrait": "assets/portraits/philipjcook.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "642386b596c3e1e1365a7c615108851607a28c434eb9871bc7ab4b0a57773dec",
+   "transcript_markdown": "transcripts/philipjcook.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "philipjcook#1",
+     "video_url": "https://www.youtube.com/watch?v=XM_FoUZhiAI",
+     "caption": "With Shawn Bushway (2017)",
+     "interviewers": "Shawn Bushway",
+     "year": 2017,
+     "length": "1:39:47",
+     "transcript_words": 13200
+    }
+   ]
+  },
+  {
+   "slug": "ralphtaylor",
+   "name": "Ralph Taylor",
+   "type": "interview",
+   "url": "ralphtaylor/",
+   "official_url": "https://www.criminologystories.com/ralphtaylor",
+   "keywords": [
+    "Johns Hopkins University",
+    "Temple University",
+    "physical environment and crime",
+    "the impact of crime on communities",
+    "urban neighborhoods",
+    "community criminology",
+    "social ecology and crime"
+   ],
+   "portrait": "assets/portraits/ralphtaylor.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "f95b8651526a4478d153e6cbb86e91e655cea5059567d85f4b39d874425ce0bc",
+   "transcript_markdown": "transcripts/ralphtaylor.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "ralphtaylor#1",
+     "video_url": "https://www.youtube.com/watch?v=71IRe5tgP2M",
+     "caption": "With Brendan Dooley (2023)",
+     "interviewers": "Brendan Dooley",
+     "year": 2023,
+     "length": "1:17:21",
+     "transcript_words": 10588
+    }
+   ]
+  },
+  {
+   "slug": "ramiromartinezjr",
+   "name": "Ramiro Martinez Jr.",
+   "type": "interview",
+   "url": "ramiromartinezjr/",
+   "official_url": "https://www.criminologystories.com/ramiromartinezjr",
+   "keywords": [
+    "Ohio State University",
+    "Texas State University",
+    "Latino Homicide",
+    "Ruth Peterson",
+    "Robert Bursik",
+    "Race and Ethnicity",
+    "Immigration and Crime"
+   ],
+   "portrait": "assets/portraits/ramiromartinezjr.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "09a295aa21abc7d56652009930a7058f472a906567ee2ad6d9fa7601b4b10e92",
+   "transcript_markdown": "transcripts/ramiromartinezjr.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "ramiromartinezjr#1",
+     "video_url": "https://www.youtube.com/watch?v=szZRZAVnbbo",
+     "caption": "With Eric Stewart (2019)",
+     "interviewers": "Eric Stewart",
+     "year": 2019,
+     "length": "0:52:31",
+     "transcript_words": 6596
+    }
+   ]
+  },
+  {
+   "slug": "richardbennett",
+   "name": "Richard Bennett",
+   "type": "interview",
+   "url": "richardbennett/",
+   "official_url": "https://www.criminologystories.com/richardbennett",
+   "keywords": [
+    "Washington State University",
+    "American University",
+    "Randolph-Macon College",
+    "Florida State University",
+    "Richard Myren",
+    "James Short",
+    "Policing",
+    "Caribbean criminology",
+    "comparative criminal justice"
+   ],
+   "portrait": "assets/portraits/richardbennett.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "44fb299f75723232a6bfdf591c5b8eee272315fd33f4a3621f38a87e68436c26",
+   "transcript_markdown": "transcripts/richardbennett.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "richardbennett#1",
+     "video_url": "https://www.youtube.com/watch?v=vvEOyeAQO8k",
+     "caption": "With Brendan Dooley (2019)",
+     "interviewers": "Brendan Dooley",
+     "year": 2019,
+     "length": "1:26:25",
+     "transcript_words": 13352
+    }
+   ]
+  },
+  {
+   "slug": "richardfelson",
+   "name": "Richard Felson",
+   "type": "interview",
+   "url": "richardfelson/",
+   "official_url": "https://www.criminologystories.com/richardfelson",
+   "keywords": [
+    "Indiana University",
+    "violence",
+    "aggression",
+    "gender",
+    "situational factors",
+    "race",
+    "alcohol",
+    "domestic violence"
+   ],
+   "portrait": "assets/portraits/richardfelson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "77d1897570e45da5b05e7a438ab27b064f2c8fbeaf3d6a14d153ddcca5ef6e21",
+   "transcript_markdown": "transcripts/richardfelson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "richardfelson#1",
+     "video_url": "https://www.youtube.com/watch?v=cSVHu1Qa-_E",
+     "caption": "With Mark Berg (2018)",
+     "interviewers": "Mark Berg",
+     "year": 2018,
+     "length": "1:16:20",
+     "transcript_words": 9270
+    }
+   ]
+  },
+  {
+   "slug": "richardquinney",
+   "name": "Richard Quinney",
+   "type": "interview",
+   "url": "richardquinney/",
+   "official_url": "https://www.criminologystories.com/richardquinney",
+   "keywords": [
+    "Criminology and politics",
+    "influence of Marx",
+    "theoretical-academic work versus applied",
+    "Peacemaking Criminology",
+    "radical criminology and mainstream"
+   ],
+   "portrait": "assets/portraits/richardquinney.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "33cf84d49686097c5db9f520b4a79dac2c9a7b2ae05fda0b29cc145960daeaee",
+   "transcript_markdown": "transcripts/richardquinney.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "richardquinney#1",
+     "video_url": "https://www.youtube.com/watch?v=cJC_HiorrH0",
+     "caption": "With John Laub (1996)",
+     "interviewers": "John Laub",
+     "year": 1996,
+     "length": "0:26:24",
+     "transcript_words": 3142
+    }
+   ]
+  },
+  {
+   "slug": "richardrosenfeld",
+   "name": "Richard Rosenfeld",
+   "type": "interview",
+   "url": "richardrosenfeld/",
+   "official_url": "https://www.criminologystories.com/richardrosenfeld",
+   "keywords": [
+    "USA",
+    "violent crime",
+    "crime statistics",
+    "crime control policy",
+    "institutional anomie theory",
+    "crime trends"
+   ],
+   "portrait": "assets/portraits/richardrosenfeld.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "03a1ce809e9cc88b4fbfc1327288787183219f82c275022f6c530b31f3dcceae",
+   "transcript_markdown": "transcripts/richardrosenfeld.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "richardrosenfeld#1",
+     "video_url": "https://www.youtube.com/watch?v=5YpbGfPwOgw",
+     "caption": "With Brendan Dooley (2013)",
+     "interviewers": "Brendan Dooley",
+     "year": 2013,
+     "length": "1:04:28",
+     "transcript_words": 8338
+    }
+   ]
+  },
+  {
+   "slug": "robertagnew",
+   "name": "Robert Agnew",
+   "type": "interview",
+   "url": "robertagnew/",
+   "official_url": "https://www.criminologystories.com/robertagnew",
+   "keywords": [
+    "USA",
+    "criminology",
+    "general strain theory",
+    "theory integration",
+    "climate change"
+   ],
+   "portrait": "assets/portraits/robertagnew.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "3d642aee7773089314589c5ef6370ba0b19076d965a3ebfa2ad860e7f0665f28",
+   "transcript_markdown": "transcripts/robertagnew.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "robertagnew#1",
+     "video_url": "https://www.youtube.com/watch?v=wTv716Fi7FI",
+     "caption": "With Timothy Brezina (2014)",
+     "interviewers": "Timothy Brezina",
+     "year": 2014,
+     "length": "1:11:33",
+     "transcript_words": 12729
+    }
+   ]
+  },
+  {
+   "slug": "robertbohm",
+   "name": "Robert Bohm",
+   "type": "interview",
+   "url": "robertbohm/",
+   "official_url": "https://www.criminologystories.com/robertbohm",
+   "keywords": [
+    "Florida State University",
+    "Jacksonville State University",
+    "death penalty",
+    "critical criminology",
+    "Richard Quinney",
+    "criminological theory",
+    "public policy",
+    "Academy of Criminal Justice Sciences"
+   ],
+   "portrait": "assets/portraits/robertbohm.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "f1cfb3b285fb811842419646c324f0c78b58ba3e9a63774246f6247b0e2ef868",
+   "transcript_markdown": "transcripts/robertbohm.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "robertbohm#1",
+     "video_url": "https://www.youtube.com/watch?v=3VnwawkZmis",
+     "caption": "With Brendan Dooley (2017)",
+     "interviewers": "Brendan Dooley",
+     "year": 2017,
+     "length": "1:14:44",
+     "transcript_words": 10470
+    }
+   ]
+  },
+  {
+   "slug": "robertbursik",
+   "name": "Robert Bursik",
+   "type": "interview",
+   "url": "robertbursik/",
+   "official_url": "https://www.criminologystories.com/robertbursik",
+   "keywords": [
+    "Chicago School",
+    "social disorganization",
+    "Shaw & McKay",
+    "Rutgers",
+    "University of Chicago",
+    "neighborhood research"
+   ],
+   "portrait": "assets/portraits/robertbursik.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "1f0db414e589d15e0be21554f7af9d40ebffc71c6c25c2bce30436a2df703f89",
+   "transcript_markdown": "transcripts/robertbursik.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "robertbursik#1",
+     "video_url": "https://www.youtube.com/watch?v=Q-rGH_tMJsI",
+     "caption": "With Brendan Dooley (2011)",
+     "interviewers": "Brendan Dooley",
+     "year": 2011,
+     "length": "0:54:28",
+     "transcript_words": 7235
+    }
+   ]
+  },
+  {
+   "slug": "robertcrutchfield",
+   "name": "Robert Crutchfield",
+   "type": "interview",
+   "url": "robertcrutchfield/",
+   "official_url": "https://www.criminologystories.com/robertcrutchfield",
+   "keywords": [
+    "Vanderbilt University",
+    "University of Washington",
+    "labor markets",
+    "economic opportunity and crime",
+    "race and ethnicity",
+    "Racial Democracy",
+    "Crime & Justice Network"
+   ],
+   "portrait": "assets/portraits/robertcrutchfield.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "b0b634004e61d4625a1b2f2663d219922c85d261ef95af96da2bbdfd07eb9788",
+   "transcript_markdown": "transcripts/robertcrutchfield.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "robertcrutchfield#1",
+     "video_url": "https://www.youtube.com/watch?v=oKZ1AMaFowY",
+     "caption": "With Charis Kubrin (2016)",
+     "interviewers": "Charis Kubrin",
+     "year": 2016,
+     "length": "1:02:48",
+     "transcript_words": 10034
+    }
+   ]
+  },
+  {
+   "slug": "robertkmerton",
+   "name": "Robert K. Merton",
+   "type": "interview",
+   "url": "robertkmerton/",
+   "official_url": "https://www.criminologystories.com/robertkmerton",
+   "keywords": [
+    "Anomie theory",
+    "social structure and anomie",
+    "functional analysis",
+    "anomie and strain",
+    "reactions to Hirschi",
+    "developments within the anomie tradition (Agnew)",
+    "white collar crime"
+   ],
+   "portrait": "assets/portraits/robertkmerton.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "0c846310417786fa69fe9317581e9829a6fb873356537e58461d0cbfec90189a",
+   "transcript_markdown": "transcripts/robertkmerton.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "robertkmerton#1",
+     "video_url": "https://www.youtube.com/watch?v=Wdgfg485ekU",
+     "caption": "With Albert Cohen (1997)",
+     "interviewers": "Albert Cohen",
+     "year": 1997,
+     "length": "0:27:00",
+     "transcript_words": 2840
+    }
+   ]
+  },
+  {
+   "slug": "rolandchilton",
+   "name": "Roland Chilton",
+   "type": "interview",
+   "url": "rolandchilton/",
+   "official_url": "https://www.criminologystories.com/rolandchilton",
+   "keywords": [
+    "USA",
+    "urban crime trends",
+    "crime statistics",
+    "characteristics of persons arrested"
+   ],
+   "portrait": "assets/portraits/rolandchilton.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "a0e0c5f65676da49c6e86adbec82a40c83232196d2cf253f9748e103e5efcfcc",
+   "transcript_markdown": "transcripts/rolandchilton.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "rolandchilton#1",
+     "video_url": "https://www.youtube.com/watch?v=nSwOQOu0kao",
+     "caption": "With Wenona Rymond-Richmond (2013)",
+     "interviewers": "Wenona Rymond-Richmond",
+     "year": 2013,
+     "length": "1:41:45",
+     "transcript_words": 16433
+    }
+   ]
+  },
+  {
+   "slug": "rolfloeber",
+   "name": "Rolf Loeber",
+   "type": "interview",
+   "url": "rolfloeber/",
+   "official_url": "https://www.criminologystories.com/rolfloeber",
+   "keywords": [
+    "USA",
+    "Netherlands",
+    "longitudinal studies",
+    "developmental research",
+    "Pittsburgh Youth Study",
+    "adolescent development",
+    "studies of Dutch youth"
+   ],
+   "portrait": "assets/portraits/rolfloeber.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "c5f387d3b4aba4eaa2abad5d141b86a209ee07b064a95748bc130af9a7dd4224",
+   "transcript_markdown": "transcripts/rolfloeber.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "rolfloeber#1",
+     "video_url": "https://www.youtube.com/watch?v=rTmwBQpLHU4",
+     "caption": "With David Farrington (2012)",
+     "interviewers": "David Farrington",
+     "year": 2012,
+     "length": "0:57:32",
+     "transcript_words": 7598
+    }
+   ]
+  },
+  {
+   "slug": "ronaldakers",
+   "name": "Ronald Akers",
+   "type": "interview",
+   "url": "ronaldakers/",
+   "official_url": "https://www.criminologystories.com/ronaldakers",
+   "keywords": [
+    "social learning theory",
+    "its criticisms",
+    "early use of self-report data",
+    "personal accounts of upbringing",
+    "training",
+    "University of Washington",
+    "mentoring"
+   ],
+   "portrait": "assets/portraits/ronaldakers.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "40b2a3f44e79b37b5aabc4dd1f4702e00ef214000f616ad776f80a9526083c3f",
+   "transcript_markdown": "transcripts/ronaldakers.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "ronaldakers#1",
+     "video_url": "https://www.youtube.com/watch?v=Efgx1DTfxQ0",
+     "caption": "With Gary Jensen (1997)",
+     "interviewers": "Gary Jensen",
+     "year": 1997,
+     "length": "0:39:14",
+     "transcript_words": 6841
+    }
+   ]
+  },
+  {
+   "slug": "ronaldvclarke",
+   "name": "Ronald V. Clarke",
+   "type": "interview",
+   "url": "ronaldvclarke/",
+   "official_url": "https://www.criminologystories.com/ronaldvclarke",
+   "keywords": [
+    "Home Office (UK)",
+    "Situational crime prevention",
+    "opportunity structure",
+    "natural experiments",
+    "environmental crime"
+   ],
+   "portrait": "assets/portraits/ronaldvclarke.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "18215cdb940fcb6a5fcf9b7998888b58adfb14beeb5f3101afcad2f62ee92d4c",
+   "transcript_markdown": "transcripts/ronaldvclarke.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "ronaldvclarke#1",
+     "video_url": "https://www.youtube.com/watch?v=afSIMmY8f7E",
+     "caption": "With Brendan Dooley (2015)",
+     "interviewers": "Brendan Dooley",
+     "year": 2015,
+     "length": "1:26:35",
+     "transcript_words": 11114
+    }
+   ]
+  },
+  {
+   "slug": "rossmatsueda",
+   "name": "Ross Matsueda",
+   "type": "interview",
+   "url": "rossmatsueda/",
+   "official_url": "https://www.criminologystories.com/rossmatsueda",
+   "keywords": [
+    "differential association",
+    "social control",
+    "labeling",
+    "rational choice theory",
+    "Donald Cressey",
+    "George Herbert Mead",
+    "neighborhoods and crime",
+    "life course trajectories",
+    "drug use and crime"
+   ],
+   "portrait": "assets/portraits/rossmatsueda.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "5d365d47b6111cc65a216447b0947b728db5d441189faab2b23919c72c319ca6",
+   "transcript_markdown": "transcripts/rossmatsueda.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "rossmatsueda#1",
+     "video_url": "https://www.youtube.com/watch?v=cxW2Yow9XtA",
+     "caption": "With Brendan Dooley (2015)",
+     "interviewers": "Brendan Dooley",
+     "year": 2015,
+     "length": "1:13:28",
+     "transcript_words": 10241
+    }
+   ]
+  },
+  {
+   "slug": "sallysimpson",
+   "name": "Sally Simpson",
+   "type": "interview",
+   "url": "sallysimpson/",
+   "official_url": "https://www.criminologystories.com/sallysimpson",
+   "keywords": [
+    "American Society of Criminology",
+    "Oregon State University",
+    "University of Massachusetts Amherst",
+    "James Short",
+    "Jim Short",
+    "Anthony R. Harris",
+    "Marshall Clinard",
+    "Peter Yeager",
+    "female offenders and victimization",
+    "Ray Paternoster",
+    "corporate Crime",
+    "deterrence",
+    "University of Maryland",
+    "Bureau of Justice Statistics"
+   ],
+   "portrait": "assets/portraits/sallysimpson.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "1eaa5c235727940efc5bc903c8ae264280755bc5bd36545a68865c12fbcb6f88",
+   "transcript_markdown": "transcripts/sallysimpson.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "sallysimpson#1",
+     "video_url": "https://www.youtube.com/watch?v=pM5YJDqMUq0",
+     "caption": "With Carole Gibbs (2018)",
+     "interviewers": "Carole Gibbs",
+     "year": 2018,
+     "length": "0:48:40",
+     "transcript_words": 6773
+    }
+   ]
+  },
+  {
+   "slug": "scottdecker",
+   "name": "Scott Decker",
+   "type": "interview",
+   "url": "scottdecker/",
+   "official_url": "https://www.criminologystories.com/scottdecker",
+   "keywords": [
+    "Florida State University",
+    "University of Missouri St. Louis",
+    "evaluation research",
+    "policing",
+    "St. Louis homicide",
+    "ethnography",
+    "street and prison gangs",
+    "burglary",
+    "armed robbery",
+    "drug smuggling",
+    "corrections",
+    "Arizona State University",
+    "Vollmer Award"
+   ],
+   "portrait": "assets/portraits/scottdecker.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "ddafc8b9ffd8c84a1f026024dc7ecef804ae37d074b1afef9a6e10b4f2750001",
+   "transcript_markdown": "transcripts/scottdecker.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "scottdecker#1",
+     "video_url": "https://www.youtube.com/watch?v=lrnJONViCBU",
+     "caption": "With David Pyrooz (2022)",
+     "interviewers": "David Pyrooz",
+     "year": 2022,
+     "length": "2:03:39",
+     "transcript_words": 16042
+    }
+   ]
+  },
+  {
+   "slug": "shaunlgabbidon",
+   "name": "Shaun L. Gabbidon",
+   "type": "interview",
+   "url": "shaunlgabbidon/",
+   "official_url": "https://www.criminologystories.com/shaunlgabbidon",
+   "keywords": [
+    "Indiana University Pennsylvania",
+    "WEB DuBois",
+    "University of Baltimore",
+    "Penn State-Harrisburg",
+    "African American contributions to criminological theory",
+    "historical criminology",
+    "racial profiling"
+   ],
+   "portrait": "assets/portraits/shaunlgabbidon.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "e4a92b945f2e78a8af345448b3f83cb1f2009821f4a06ac45efb46f7bf5c76da",
+   "transcript_markdown": "transcripts/shaunlgabbidon.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "shaunlgabbidon#1",
+     "video_url": "https://www.youtube.com/watch?v=gq8RjRR5wAA",
+     "caption": "With Johnny Rice (2025)",
+     "interviewers": "Johnny Rice",
+     "year": 2025,
+     "length": "0:57:19",
+     "transcript_words": 7944
+    }
+   ]
+  },
+  {
+   "slug": "shawnbushway",
+   "name": "Shawn Bushway",
+   "type": "interview",
+   "url": "shawnbushway/",
+   "official_url": "https://www.criminologystories.com/shawnbushway",
+   "keywords": [
+    "Buffalo",
+    "New York; Notre Dame University; economics",
+    "crime",
+    "and policy; Carnegie-Mellon University; desistance; work and crime; recidivism; RAND Corporation"
+   ],
+   "portrait": "assets/portraits/shawnbushway.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "826391bbb01a00a2cda5de11418cb548f7143f8e1e1224e840fe699079155951",
+   "transcript_markdown": "transcripts/shawnbushway.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "shawnbushway#1",
+     "video_url": "https://www.youtube.com/watch?v=2l6SgJ7ek24",
+     "caption": "With Megan Denver (2025)",
+     "interviewers": "Megan Denver",
+     "year": 2025,
+     "length": "1:47:32",
+     "transcript_words": 18753
+    }
+   ]
+  },
+  {
+   "slug": "simondinitz",
+   "name": "Simon Dinitz",
+   "type": "interview",
+   "url": "simondinitz/",
+   "official_url": "https://www.criminologystories.com/simondinitz",
+   "keywords": [
+    "Containment Theory",
+    "Chicago School",
+    "social Disorganization",
+    "corrections",
+    "early research on violence",
+    "correctional research",
+    "delinquency"
+   ],
+   "portrait": "assets/portraits/simondinitz.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "192aa49448f99a593f3ede4df5ea0e57a2516a0221cd14cabb441623707f18d1",
+   "transcript_markdown": "transcripts/simondinitz.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "simondinitz#1",
+     "video_url": "https://www.youtube.com/watch?v=sUa1YnLEsVU",
+     "caption": "With Frank Scarpitti (1996)",
+     "interviewers": "Frank Scarpitti",
+     "year": 1996,
+     "length": "0:23:15",
+     "transcript_words": 3813
+    }
+   ]
+  },
+  {
+   "slug": "sonjasnacken",
+   "name": "Sonja Snacken",
+   "type": "interview",
+   "url": "sonjasnacken/",
+   "official_url": "https://www.criminologystories.com/sonjasnacken",
+   "keywords": [
+    "Criminology",
+    "penology",
+    "prisoners' rights",
+    "human rights",
+    "imprisonment",
+    "punishment",
+    "prison reform",
+    "criminal justice systems",
+    "sociology of law",
+    "multidisciplinary criminology"
+   ],
+   "portrait": "assets/portraits/sonjasnacken.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "b4afd0ba2279a27476948d6bc0af4331966618feb75a18923c599bb9e92905bb",
+   "transcript_markdown": "transcripts/sonjasnacken.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "sonjasnacken#1",
+     "video_url": "https://www.youtube.com/watch?v=rxN5rC-2bWA",
+     "caption": "With Hilde Tubex (2014)",
+     "interviewers": "Hilde Tubex",
+     "year": 2014,
+     "length": "0:51:21",
+     "transcript_words": 7409
+    }
+   ]
+  },
+  {
+   "slug": "stevenfmessner",
+   "name": "Steven F. Messner",
+   "type": "interview",
+   "url": "stevenfmessner/",
+   "official_url": "https://www.criminologystories.com/stevenfmessner",
+   "keywords": [
+    "USA",
+    "social organization and crime",
+    "institutional anomie theory",
+    "criminal homicide",
+    "Germany",
+    "spatial patterns of violent crime",
+    "crime in China"
+   ],
+   "portrait": "assets/portraits/stevenfmessner.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "830bf71df6fa705670c8de8ac2bfb0de8fa47a7c344a1bc18ce91504d66fc722",
+   "transcript_markdown": "transcripts/stevenfmessner.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "stevenfmessner#1",
+     "video_url": "https://www.youtube.com/watch?v=elTc7FvqiKk",
+     "caption": "With Eric P. Baumer (2013)",
+     "interviewers": "Eric P. Baumer",
+     "year": 2013,
+     "length": "1:11:30",
+     "transcript_words": 8642
+    }
+   ]
+  },
+  {
+   "slug": "terencethornberry",
+   "name": "Terence Thornberry",
+   "type": "interview",
+   "url": "terencethornberry/",
+   "official_url": "https://www.criminologystories.com/terencethornberry",
+   "keywords": [
+    "Fordham University",
+    "University of Pennsylvania",
+    "State University of NY at Albany",
+    "Univ Colorado",
+    "Univ Maryland",
+    "Criminally Insane",
+    "Thorsten Sellin",
+    "Marvin Wolfgang",
+    "Charles Wellford",
+    "Freda Adler",
+    "Graeme Newman",
+    "Delinquency in a birth cohort",
+    "co-Occurrence of delinquency",
+    "gang membership & delinquency"
+   ],
+   "portrait": "assets/portraits/terencethornberry.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "8702a1323a81ad6908e961c009b3dc86837603c8407e3eceb17d4af0fe0873df",
+   "transcript_markdown": "transcripts/terencethornberry.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "terencethornberry#1",
+     "video_url": "https://www.youtube.com/watch?v=as6uUcjJcI8",
+     "caption": "With Brendan Dooley (2017)",
+     "interviewers": "Brendan Dooley",
+     "year": 2017,
+     "length": "1:28:12",
+     "transcript_words": 11103
+    }
+   ]
+  },
+  {
+   "slug": "terriemoffitt",
+   "name": "Terrie Moffitt",
+   "type": "interview",
+   "url": "terriemoffitt/",
+   "official_url": "https://www.criminologystories.com/terriemoffitt",
+   "keywords": [
+    "USA",
+    "developmental taxonomy",
+    "Dunedin Study",
+    "genetics and crime",
+    "life-course criminology",
+    "longitudinal research"
+   ],
+   "portrait": "assets/portraits/terriemoffitt.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "2b8b3ccfc5aa4c9d46fc13de75e4e98a23a063e7fa18b9360c6676aa759b32eb",
+   "transcript_markdown": "transcripts/terriemoffitt.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "terriemoffitt#1",
+     "video_url": "https://www.youtube.com/watch?v=ONSMfyugWJI",
+     "caption": "With Brendan Dooley (2012)",
+     "interviewers": "Brendan Dooley",
+     "year": 2012,
+     "length": "1:00:47",
+     "transcript_words": 8912
+    }
+   ]
+  },
+  {
+   "slug": "toddclear",
+   "name": "Todd Clear",
+   "type": "interview",
+   "url": "toddclear/",
+   "official_url": "https://www.criminologystories.com/toddclear",
+   "keywords": [
+    "Anderson College",
+    "SUNY at Albany",
+    "Vincent O'Leary",
+    "corrections",
+    "penology",
+    "community corrections",
+    "community justice",
+    "American Society of Criminology",
+    "Academy of Criminal Justice Sciences"
+   ],
+   "portrait": "assets/portraits/toddclear.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "3e97ea5c98a36161db29a5a00763e6382b7bafd2e23b547de330a0b0772978e9",
+   "transcript_markdown": "transcripts/toddclear.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "toddclear#1",
+     "video_url": "https://www.youtube.com/watch?v=nXAwiQe1-Og",
+     "caption": "With Natasha Frost (2017)",
+     "interviewers": "Natasha Frost",
+     "year": 2017,
+     "length": "1:12:04",
+     "transcript_words": 11110
+    }
+   ]
+  },
+  {
+   "slug": "tombarker",
+   "name": "Tom Barker",
+   "type": "interview",
+   "url": "tombarker/",
+   "official_url": "https://www.criminologystories.com/tombarker",
+   "keywords": [
+    "policing",
+    "Alabama",
+    "Mississippi",
+    "police corruption",
+    "outlaw motorcycle gangs",
+    "organized crime",
+    "writing",
+    "Academy of Criminal Justice Sciences",
+    "oralhistoryofcriminology.org"
+   ],
+   "portrait": "assets/portraits/tombarker.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "425647cbaebaf974024a66474e5372ae825d038efa12d3fb5f4144f1a07debab",
+   "transcript_markdown": "transcripts/tombarker.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "tombarker#1",
+     "video_url": "https://www.youtube.com/watch?v=gvoNeT5Ov9Y",
+     "caption": "With Jay Albanese (2018)",
+     "interviewers": "Jay Albanese",
+     "year": 2018,
+     "length": "0:58:01",
+     "transcript_words": 8388
+    }
+   ]
+  },
+  {
+   "slug": "tonytravisano",
+   "name": "Tony Travisano",
+   "type": "interview",
+   "url": "tonytravisano/",
+   "official_url": "https://www.criminologystories.com/tonytravisano",
+   "keywords": [
+    "American Correctional Association",
+    "juvenile and adult corrections",
+    "correctional administration",
+    "accreditation",
+    "professionalization",
+    "prison crowding"
+   ],
+   "portrait": "assets/portraits/tonytravisano.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "32ccd05da2d3ce13cdc619eec04ed36c55e6874cdecdd678b4be7f78ec74b4f8",
+   "transcript_markdown": "transcripts/tonytravisano.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "tonytravisano#1",
+     "video_url": "https://www.youtube.com/watch?v=rMa_jcPKAdM",
+     "caption": "With Norm Carlson (1996)",
+     "interviewers": "Norm Carlson",
+     "year": 1996,
+     "length": "0:32:35",
+     "transcript_words": 4827
+    }
+   ]
+  },
+  {
+   "slug": "travishirschi",
+   "name": "Travis Hirschi",
+   "type": "panel",
+   "url": "travishirschi/",
+   "official_url": "https://www.criminologystories.com/travishirschi",
+   "keywords": [
+    "self-control theory",
+    "contrasts with other theories of crime"
+   ],
+   "portrait": "assets/portraits/travishirschi.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "1f5377e9273631b8c4b0fe6ac383a1b9da3e66026f17d28c5d04d2276265eb92",
+   "transcript_markdown": "transcripts/travishirschi.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "travishirschi#student-panel",
+     "type": "Student panel",
+     "video_url": "https://www.youtube.com/watch?v=1k809hadWbM",
+     "caption": "Student Panel with Travis Hirschi (1997)",
+     "participants": "Student Panel",
+     "year": 1997,
+     "length": "0:53:57",
+     "transcript_words": 6873
+    }
+   ]
+  },
+  {
+   "slug": "vesnanikolicristanovic",
+   "name": "Vesna Nikolic-Ristanovic",
+   "type": "interview",
+   "url": "vesnanikolicristanovic/",
+   "official_url": "https://www.criminologystories.com/vesnanikolicristanovic",
+   "keywords": [
+    "Serbia",
+    "victimology",
+    "gender-based violence",
+    "peace and conflict studies",
+    "criminology in Europe"
+   ],
+   "portrait": "assets/portraits/vesnanikolicristanovic.jpg",
+   "portrait_upscaled": true,
+   "portrait_source_sha256": "3faf070d76cc9794da38f9aa31a91a4432ebd0ce804238d0115edb45a3abd449",
+   "transcript_markdown": "transcripts/vesnanikolicristanovic.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "vesnanikolicristanovic#1",
+     "video_url": "https://www.youtube.com/watch?v=mmV4pfWNAZk",
+     "caption": "With Ljiljana Stevkovic (2015)",
+     "interviewers": "Ljiljana Stevkovic",
+     "year": 2015,
+     "length": "0:31:49",
+     "transcript_words": 2959
+    }
+   ]
+  },
+  {
+   "slug": "vincentwebb",
+   "name": "Vincent Webb",
+   "type": "interview",
+   "url": "vincentwebb/",
+   "official_url": "https://www.criminologystories.com/vincentwebb",
+   "keywords": [
+    "University of Nebraska at Omaha",
+    "Iowa State University",
+    "Drake University",
+    "Law Enforcement Assistance Administration",
+    "Sam Houston State University",
+    "evaluation research",
+    "Joint Commission on Criminology and Criminal Justice Education",
+    "Academy of Criminal Justice Sciences",
+    "Justice Quarterly",
+    "Arizona State University",
+    "international education"
+   ],
+   "portrait": "assets/portraits/vincentwebb.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "39c802444e79f026379cd42ba492bd3a710010595994e0f4cd83585638528e7c",
+   "transcript_markdown": "transcripts/vincentwebb.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "vincentwebb#1",
+     "video_url": "https://www.youtube.com/watch?v=l_jIz_Vwyk4",
+     "caption": "With Gary Cordner (2017)",
+     "interviewers": "Gary Cordner",
+     "year": 2017,
+     "length": "1:22:02",
+     "transcript_words": 12357
+    }
+   ]
+  },
+  {
+   "slug": "williamchambliss",
+   "name": "William Chambliss",
+   "type": "interview",
+   "url": "williamchambliss/",
+   "official_url": "https://www.criminologystories.com/williamchambliss",
+   "keywords": [
+    "Training at UCLA and Indiana University",
+    "qualitative work (Box Man, On the Take, and “The Saints and the Roughnecks”)",
+    "Law",
+    "Order and Power",
+    "working within the critical criminology tradition",
+    "the War on Drugs",
+    "state organized crime"
+   ],
+   "portrait": "assets/portraits/williamchambliss.jpg",
+   "portrait_upscaled": false,
+   "portrait_source_sha256": "48bd16a5485252490b03d365eae09233938654fc724e8cef62afb3f239092699",
+   "transcript_markdown": "transcripts/williamchambliss.md",
+   "arweave_tx": null,
+   "in_gallery": true,
+   "recordings": [
+    {
+     "id": "williamchambliss#1",
+     "video_url": "https://www.youtube.com/watch?v=ceV4Skc-TiQ",
+     "caption": "With Mark Hamm (1996)",
+     "interviewers": "Mark Hamm",
+     "year": 1996,
+     "length": "1:26:23",
+     "transcript_words": 15614
+    }
+   ]
+  }
+ ]
+}
