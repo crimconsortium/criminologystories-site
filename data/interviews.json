@@ -19,7 +19,7 @@
     "social versus biological causes of criminal behavior"
    ],
    "portrait": "assets/portraits/adrianraine.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "b0af868ae046cfe76fffeb01b096cfb02eea878f9b3c0946759de428f110d46d",
    "transcript_markdown": "transcripts/adrianraine.md",
    "arweave_tx": null,
@@ -84,7 +84,7 @@
     "co-offending"
    ],
    "portrait": "assets/portraits/albertreiss.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "ae50c3c610e08244484a90457097d9c547bfe564ebf5d367561bc892d66340cd",
    "transcript_markdown": "transcripts/albertreiss.md",
    "arweave_tx": null,
@@ -461,7 +461,7 @@
     "policy"
    ],
    "portrait": "assets/portraits/charlesrtittle.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "e1ad63455526acc242c230da2eafb9e746768d3664c7f15ac0494b7cee7a8113",
    "transcript_markdown": "transcripts/charlesrtittle.md",
    "arweave_tx": null,
@@ -527,7 +527,7 @@
     "Eurogang Project"
    ],
    "portrait": "assets/portraits/cherylmaxson.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "6239f08d0bca5e9be351ac9011434da6fe5e35de6a140a9f1083fb7029296dbd",
    "transcript_markdown": "transcripts/cherylmaxson.md",
    "arweave_tx": null,
@@ -652,7 +652,7 @@
     "wrongful convictions"
    ],
    "portrait": "assets/portraits/cronaldhuff.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "436195376eba37aa17cb1cd0ec7d35058d80c640d1259e671edb69acef21c701",
    "transcript_markdown": "transcripts/cronaldhuff.md",
    "arweave_tx": null,
@@ -777,7 +777,7 @@
     "research collaborations"
    ],
    "portrait": "assets/portraits/davidfarrington.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "948fe5899a95c49547277f9be33df332627631321bbd080c3a1b001a741b80b5",
    "transcript_markdown": "transcripts/davidfarrington.md",
    "arweave_tx": null,
@@ -955,7 +955,7 @@
     "delinquency"
    ],
    "portrait": "assets/portraits/delbertelliott.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "cd18d307cdf9d6c443e96ad95619a842db831b836acbec12071d5f9b8317d8e6",
    "transcript_markdown": "transcripts/delbertelliott.md",
    "arweave_tx": null,
@@ -986,7 +986,7 @@
     "experimental design"
    ],
    "portrait": "assets/portraits/denisegottfredson.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "eb076cde2de43072bb507f3f68e42131727a36b48c5eb20986e36b33faf912b4",
    "transcript_markdown": "transcripts/denisegottfredson.md",
    "arweave_tx": null,
@@ -1579,7 +1579,7 @@
     "Larry Hoover"
    ],
    "portrait": "assets/portraits/garycordner.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "c67238419a5df2bb0a97f42c71cc7fcacb8f26657d09dc347236885ec06ac788",
    "transcript_markdown": "transcripts/garycordner.md",
    "arweave_tx": null,
@@ -1646,7 +1646,7 @@
     "global terrorism"
    ],
    "portrait": "assets/portraits/garylafree.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "b46227619b1e2ef770f914e4044033c9743b323fcefbffe63d75549965e91cea",
    "transcript_markdown": "transcripts/garylafree.md",
    "arweave_tx": null,
@@ -1806,7 +1806,7 @@
     "the state of theory"
    ],
    "portrait": "assets/portraits/gilbertgeis.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "6a345ca6f89fdee95690eaff5b01ec453053d4884450c91855401bf1fb1711e5",
    "transcript_markdown": "transcripts/gilbertgeis.md",
    "arweave_tx": null,
@@ -2025,7 +2025,7 @@
     "institutional review boards (IRB)"
    ],
    "portrait": "assets/portraits/howardbecker.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "b96090c1e9fa7b5b3e06f3a1705371af0dc06c390c3e65478a1a4a405dd26d60",
    "transcript_markdown": "transcripts/howardbecker.md",
    "arweave_tx": null,
@@ -2533,7 +2533,7 @@
     "Justice Quarterly"
    ],
    "portrait": "assets/portraits/johnconley.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "0bb87e5c1a483ce650c86d0d95dc1728a080105db990748dee82b14443b5c226",
    "transcript_markdown": "transcripts/johnconley.md",
    "arweave_tx": null,
@@ -2729,7 +2729,7 @@
     "Criminal Research Information Management Evaluation System"
    ],
    "portrait": "assets/portraits/larryhoover.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "ce72b202edd3546c02b6eb40cbffca8d28fefb72965c9b7a7d664a27ff659310",
    "transcript_markdown": "transcripts/larryhoover.md",
    "arweave_tx": null,
@@ -2773,7 +2773,7 @@
     "crime harm index"
    ],
    "portrait": "assets/portraits/lawrencewsherman.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "60e01021826677f41463f372aeb3dcc8f595cfda0bb9837c4e7565c22b128920",
    "transcript_markdown": "transcripts/lawrencewsherman.md",
    "arweave_tx": null,
@@ -2954,7 +2954,7 @@
     "situational crime prevention"
    ],
    "portrait": "assets/portraits/marcusfelson.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "0500c66ab05cba388e517227260504b11167bea9e9892d492589bfb396bb8293",
    "transcript_markdown": "transcripts/marcusfelson.md",
    "arweave_tx": null,
@@ -3091,7 +3091,7 @@
     "international work"
    ],
    "portrait": "assets/portraits/marshallclinard.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "d5707c05f364cdbe4cce0396067bfe25178972d8ade18237be0856a2f87b2d6f",
    "transcript_markdown": "transcripts/marshallclinard.md",
    "arweave_tx": null,
@@ -3137,7 +3137,7 @@
     "polyvictimization"
    ],
    "portrait": "assets/portraits/martin-schwartz.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "f449886eefeb57e12d8c090d17219798f98d6e06b2cb6f764fa7c07c30379898",
    "transcript_markdown": "transcripts/martin-schwartz.md",
    "arweave_tx": null,
@@ -3235,7 +3235,7 @@
     "mentoring"
    ],
    "portrait": "assets/portraits/marvinwolfgang.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "e5f03092cc8aaac1844a157a311899fc4bdec9d7d54155e3b6b73b14df112ec1",
    "transcript_markdown": "transcripts/marvinwolfgang.md",
    "arweave_tx": null,
@@ -3598,7 +3598,7 @@
     "changes in corrections and its future"
    ],
    "portrait": "assets/portraits/normcarlson.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "18c755f108feb1b313dfae6f6453b24fb39b09983a0f0336335b5ea5cada299c",
    "transcript_markdown": "transcripts/normcarlson.md",
    "arweave_tx": null,
@@ -3869,7 +3869,7 @@
     "comparative criminal justice"
    ],
    "portrait": "assets/portraits/richardbennett.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "44fb299f75723232a6bfdf591c5b8eee272315fd33f4a3621f38a87e68436c26",
    "transcript_markdown": "transcripts/richardbennett.md",
    "arweave_tx": null,
@@ -4031,7 +4031,7 @@
     "Academy of Criminal Justice Sciences"
    ],
    "portrait": "assets/portraits/robertbohm.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "f1cfb3b285fb811842419646c324f0c78b58ba3e9a63774246f6247b0e2ef868",
    "transcript_markdown": "transcripts/robertbohm.md",
    "arweave_tx": null,
@@ -4063,7 +4063,7 @@
     "neighborhood research"
    ],
    "portrait": "assets/portraits/robertbursik.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "1f0db414e589d15e0be21554f7af9d40ebffc71c6c25c2bce30436a2df703f89",
    "transcript_markdown": "transcripts/robertbursik.md",
    "arweave_tx": null,
@@ -4129,7 +4129,7 @@
     "white collar crime"
    ],
    "portrait": "assets/portraits/robertkmerton.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "0c846310417786fa69fe9317581e9829a6fb873356537e58461d0cbfec90189a",
    "transcript_markdown": "transcripts/robertkmerton.md",
    "arweave_tx": null,
@@ -4192,7 +4192,7 @@
     "studies of Dutch youth"
    ],
    "portrait": "assets/portraits/rolfloeber.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "c5f387d3b4aba4eaa2abad5d141b86a209ee07b064a95748bc130af9a7dd4224",
    "transcript_markdown": "transcripts/rolfloeber.md",
    "arweave_tx": null,
@@ -4291,7 +4291,7 @@
     "drug use and crime"
    ],
    "portrait": "assets/portraits/rossmatsueda.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "5d365d47b6111cc65a216447b0947b728db5d441189faab2b23919c72c319ca6",
    "transcript_markdown": "transcripts/rossmatsueda.md",
    "arweave_tx": null,
@@ -4839,7 +4839,7 @@
     "state organized crime"
    ],
    "portrait": "assets/portraits/williamchambliss.jpg",
-   "portrait_upscaled": false,
+   "portrait_upscaled": true,
    "portrait_source_sha256": "48bd16a5485252490b03d365eae09233938654fc724e8cef62afb3f239092699",
    "transcript_markdown": "transcripts/williamchambliss.md",
    "arweave_tx": null,
