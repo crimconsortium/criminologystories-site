@@ -162,3 +162,26 @@ code { font-size: 0.9em; }
 .footer-title { font-family: var(--serif); font-style: italic; font-size: var(--text-lg); color: var(--ink); margin-top: 0 !important; }
 .footer-nav { display: grid; gap: 0.1rem; align-content: start; }
 .footer-nav a { padding-block: 0.35rem; }
+
+/* keywords as links, keyword pages */
+.keywords a { text-decoration: underline; text-decoration-color: var(--rule-strong); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.keywords a:hover { text-decoration-thickness: 2px; }
+.keywords a[data-n]::after { content: "\00a0" attr(data-n); font-size: 0.85em; color: var(--ink-3); display: inline-block; text-decoration: none; }
+.topic { padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(3rem, 2rem + 4vw, 6rem); }
+.topic h1 { font-size: var(--text-2xl); margin-top: 0.5rem; }
+.topic-count { font-family: var(--serif); font-size: var(--text-lg); color: var(--ink-2); margin: 0.75rem 0 1.5rem; }
+.topic-block { border-top: 1px solid var(--rule-strong); margin-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); padding-top: 1.25rem; }
+.topic-block h2 { font-size: var(--text-xl); }
+.prose p.topic-note, .topic-note { font-family: var(--sans); font-size: var(--text-sm); color: var(--ink-2); margin: 0.5rem 0 0; }
+.topic-block .keywords { font-size: var(--text-sm); max-width: none; }
+.button { display: inline-block; margin-top: 0.5rem; padding: 0.7rem 1.1rem; min-height: 44px; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600; border-radius: 2px; }
+.button:hover { background: var(--ink-2); }
+.kw-filter { margin-top: 1.75rem; max-width: 24rem; }
+.kw-group { margin-top: 2rem; }
+.kw-group[hidden], .kw-list li[hidden], .kw-letters[hidden] { display: none; }
+.prose .kw-group h2 { font-size: var(--text-lg); margin: 0; border-top: 1px solid var(--rule-strong); padding-top: 0.75rem; }
+.kw-list { list-style: none; margin: 0.75rem 0 0; padding: 0; columns: 16rem auto; column-gap: 2.5rem; font-size: var(--text-sm); }
+.kw-list li { break-inside: avoid; padding-block: 0.2rem; }
+.kw-n { color: var(--ink-3); font-size: 0.85em; }
+.kw-letters { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin-top: 2rem; font-weight: 600; font-size: var(--text-sm); }
+.kw-letters a { padding: 0.35rem 0.15rem; }
