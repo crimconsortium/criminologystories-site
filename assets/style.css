@@ -185,3 +185,16 @@ code { font-size: 0.9em; }
 .kw-n { color: var(--ink-3); font-size: 0.85em; }
 .kw-letters { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin-top: 2rem; font-weight: 600; font-size: var(--text-sm); }
 .kw-letters a { padding: 0.35rem 0.15rem; }
+
+/* subjects, broader and narrower keywords */
+.topic-part { font-size: var(--text-sm); color: var(--ink-2); margin: -0.75rem 0 1.5rem; }
+.scholar-via { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; padding: 1.5rem 0.7rem 0.6rem; font-size: var(--text-xs); line-height: 1.25; color: #fff; background: linear-gradient(to top, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0) 100%); }
+.scholar-via > span { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.narrower-count { font-family: var(--sans); font-size: var(--text-sm); font-weight: 600; margin: 1.5rem 0 1rem; }
+.topic-block .scholar-grid { margin-top: 1.25rem; }
+.subject-list { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 2.5rem; font-size: var(--text-sm); }
+.subject-list li { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); display: grid; gap: 0.1rem; }
+.subject-list a { font-weight: 600; }
+.subject-list span { color: var(--ink-3); font-size: var(--text-xs); }
+#kw-browse[hidden] { display: none; }
+.topic .kw-list { margin-top: 1rem; }

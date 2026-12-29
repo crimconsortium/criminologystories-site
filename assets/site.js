@@ -45,6 +45,7 @@
       g.hidden = !any;
     });
     if (top) top.hidden = !!q;
+    var browse = document.getElementById('kw-browse'); if (browse) browse.hidden = !!q;
     if (letters) letters.hidden = !!q;
     if (!q) { status.hidden = true; status.textContent = ''; return; }
     status.hidden = false;
