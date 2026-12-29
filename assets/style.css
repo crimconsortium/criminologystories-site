@@ -80,7 +80,15 @@ code { font-size: 0.9em; }
 /* interview */
 .interview { display: grid; gap: clamp(1.5rem, 1rem + 3vw, 4rem); padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(3rem, 2rem + 4vw, 6rem); grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 60rem) {
-  .interview { grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr); align-items: start; }
+  /* The picture column floats, so the transcript runs beside it and then under it. The right edge stays where it was. */
+  .interview { display: flow-root; --side: clamp(16rem, 30vw, 22rem); --side-gap: clamp(1.5rem, 1rem + 3vw, 4rem); }
+  .interview-side { float: left; width: var(--side); margin: 0 var(--side-gap) 2rem 0; }
+  .interview-main { max-width: calc(var(--side) + var(--side-gap) + var(--measure)); }
+  .interview-main .transcript, .interview-main .note, .interview-main .pager { max-width: none; }
+  .interview-main .video { display: flow-root; }
+  .interview-main .pager { clear: both; }
+  .interview-main .recording + .recording { border-top: 0; padding-top: 0; }
+  .interview-main .recording + .recording::before { content: ""; display: flow-root; border-top: 1px solid var(--rule-strong); margin-bottom: clamp(1.75rem, 1.25rem + 2vw, 3rem); }
 }
 .portrait { width: 100%; filter: grayscale(1); border-radius: 2px; background: var(--paper-2); }
 @media (max-width: 59.99rem) {
