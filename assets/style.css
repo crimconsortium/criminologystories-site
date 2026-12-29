@@ -92,12 +92,17 @@ code { font-size: 0.9em; }
 }
 .portrait { width: 100%; filter: grayscale(1); border-radius: 2px; background: var(--paper-2); }
 @media (max-width: 59.99rem) {
-  .interview-side { display: grid; grid-template-columns: minmax(7rem, 11rem) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+  /* Sideways phones and tablets: the picture floats, so the abstract and keywords run beside it and then under it. */
+  .interview-side { display: flow-root; }
+  .interview-side .portrait { float: left; width: clamp(9rem, 28vw, 14rem); margin: 0.3rem 1.5rem 0.75rem 0; }
+  .side-keywords .keywords { display: block; max-width: none; line-height: 1.75; }
+  .side-keywords .keywords li { display: inline; }
+  .interview-side .record { clear: both; padding-top: 1.25rem; margin-top: 0; }
   .interview-main { order: -1; display: contents; }
   .interview-main > .crumb, .interview-main > h1 { order: -1; }
   .interview { display: flex; flex-direction: column; }
 }
-@media (max-width: 30rem) { .interview-side { grid-template-columns: minmax(0, 1fr); } .portrait { max-width: 14rem; } }
+@media (max-width: 30rem) { .interview-side .portrait { float: none; width: 100%; max-width: 14rem; margin: 0 0 1.25rem; } }
 .record { margin: 1.25rem 0 0; font-size: var(--text-xs); }
 .side-block { margin-top: 1.25rem; }
 .side-block h2 { font-family: var(--sans); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 0.4rem; }
@@ -119,6 +124,8 @@ code { font-size: 0.9em; }
 .recording-title { font-size: var(--text-lg); font-weight: 600; }
 .rec-meta { color: var(--ink-3); font-size: var(--text-xs); margin-top: 0.35rem; }
 .video { margin: 1rem 0 0; max-width: var(--measure); }
+/* On a short, wide screen, keep the whole video in view. */
+@media (orientation: landscape) and (max-height: 30rem) { .video { max-width: min(var(--measure), calc((100vh - 3.5rem) * 16 / 9)); } }
 .video-frame { position: relative; aspect-ratio: 16 / 9; background: #111; border-radius: 2px; overflow: hidden; }
 .video-frame iframe, .video-frame video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .video figcaption { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem 1rem; font-size: var(--text-xs); color: var(--ink-3); margin-top: 0.5rem; }
