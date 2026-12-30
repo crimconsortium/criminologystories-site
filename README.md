@@ -1,7 +1,6 @@
 # criminologystories-site
 
-Built files for the preview of the new Oral History of Criminology Project site at
-https://criminologystories.crimconsortium.com.
+Built files for the Oral History of Criminology Project website, https://www.criminologystories.com
 
 These pages are generated from the public dataset repository
 [crimconsortium/criminologystories](https://github.com/crimconsortium/criminologystories).
